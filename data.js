@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-11-28T14:57-03:00",
+ "updated": "2026-11-28T17:37-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,76 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/11/28/malvinas-el-gobierno-bonaerense-critico-a-milei-tras-el-fallo-del-tribunal-del-mar",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Malvinas: el Gobierno bonaerense criticó a Milei tras el fallo del Tribunal del Mar",
+   "link": "https://www.filo.news/noticia/2026/11/28/malvinas-el-gobierno-bonaerense-critico-a-milei-tras-el-fallo-del-tribunal-del-mar",
+   "excerpt": "A través del ministro Carlos Bianco, la administración provincial reclamó “unidad nacional y firmeza diplomática” luego del rechazo al pedido argentino para frenar la explotación petrolera británica.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/28/screenshot20251229124418_drive_(1)2185_re.jpg",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T17:30-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": false,
+   "article": "f7a6abd0bc04b139"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/28/franco-colapinto-largara-14-en-el-gp-de-qatar-de-formula-1-george-russell-consiguio-la-pole-position",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Franco Colapinto largará 14° en el GP de Qatar de Fórmula 1: George Russell consiguió la pole position",
+   "link": "https://www.filo.news/noticia/2026/11/28/franco-colapinto-largara-14-en-el-gp-de-qatar-de-formula-1-george-russell-consiguio-la-pole-position",
+   "excerpt": "El piloto argentino logró avanzar a la Q2, pero quedó fuera de la última tanda clasificatoria. Mercedes ocupará la primera fila de la carrera del domingo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/28/2611280049837_re.jpg",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T16:20-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": false,
+   "article": "1effe58d5135256a"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1045337",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T15:54-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": true,
+   "article": "0feb7150aae21e1b"
+  },
+  {
+   "id": "https://www.ciperchile.cl/?p=202557",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Mesas de conversación Sala Vergara 240 +CIPER UDP",
+   "link": "https://www.ciperchile.cl/2026/11/28/mesas-de-conversacion-sala-vergara-240-ciper-udp/?utm_source=rss&utm_medium=rss&utm_campaign=mesas-de-conversacion-sala-vergara-240-ciper-udp",
+   "excerpt": "﻿ La entrada Mesas de conversación Sala Vergara 240 +CIPER UDP se publicó primero en CIPER Chile .",
+   "image": "",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T15:27-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": true,
+   "article": ""
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/28/torneo-clausura-2026-que-partidos-se-juegan-este-sabado-por-los-cuartos-de-final",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Torneo Clausura 2026: qué partidos se juegan este sábado, por los cuartos de final",
+   "link": "https://www.filo.news/noticia/2026/11/28/torneo-clausura-2026-que-partidos-se-juegan-este-sabado-por-los-cuartos-de-final",
+   "excerpt": "Vélez recibirá a Independiente y River visitará a Instituto de Córdoba en el inicio de los cuartos de final. Conocé los horarios, las transmisiones y cómo sigue la competencia.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/28/argentumgambeta20262597sq(1)3617.jpg",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T15:14-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": false,
+   "article": "db53cb815fe3026d"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/11/28/farmaceuticos-presentaron-un-amparo-contra-la-desregulacion-de-productos-biomedicos-del-gobierno",
    "source": "Filo.News",
