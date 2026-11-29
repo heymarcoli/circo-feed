@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-11-29T15:31-03:00",
+ "updated": "2026-11-29T17:59-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,34 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-la-participacion-alcanzo-el-68-2-y-marco-un-record-historico",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Elecciones en España: la participación alcanzó el 68,2% y marcó un récord histórico",
+   "link": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-la-participacion-alcanzo-el-68-2-y-marco-un-record-historico",
+   "excerpt": "La asistencia a las urnas superó los registros anteriores en los primeros avances oficiales. Más de 38 millones de ciudadanos fueron convocados para renovar el Congreso y parte del Senado.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/29/261129803scaled1427_re.jpg",
+   "day": "2026-11-29",
+   "ts": "2026-11-29T17:02-03:00",
+   "first_seen": "2026-11-29",
+   "og_checked": false,
+   "article": "1f456c676a15ac5d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/29/el-cottolengo-don-orione-reclama-una-deuda-de-mas-de-usd700-millones-al-gobierno-y-evalua-ir-a-la-justicia",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El Cottolengo Don Orione reclama una deuda de más de $700 millones al Gobierno y evalúa ir a la Justicia",
+   "link": "https://www.filo.news/noticia/2026/11/29/el-cottolengo-don-orione-reclama-una-deuda-de-mas-de-usd700-millones-al-gobierno-y-evalua-ir-a-la-justicia",
+   "excerpt": "La falta de pagos por medicamentos e insumos afecta a unos 120 residentes con discapacidad. La institución analiza iniciar una nueva acción judicial tras un conflicto anterior por $828 millones.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/29/260927514scaled9621_re.jpg",
+   "day": "2026-11-29",
+   "ts": "2026-11-29T16:19-03:00",
+   "first_seen": "2026-11-29",
+   "og_checked": false,
+   "article": "82fd673e5d1f182b"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-murio-un-hombre-en-un-colegio-electoral-y-hubo-problemas-durante-la-votacion",
    "source": "Filo.News",
