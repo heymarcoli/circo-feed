@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-11-28T17:37-03:00",
+ "updated": "2026-11-28T23:42-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,48 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/11/28/un-terremoto-de-magnitud-5-0-sacudio-el-sur-de-california",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Un terremoto de magnitud 5,0 sacudió el sur de California",
+   "link": "https://www.filo.news/noticia/2026/11/28/un-terremoto-de-magnitud-5-0-sacudio-el-sur-de-california",
+   "excerpt": "El sismo, con epicentro frente a Manhattan Beach, activó alertas tempranas, obligó a abortar un aterrizaje y encendió bengalas de seguridad en una refinería.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/28/losangeles6569_re.png",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T20:50-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": false,
+   "article": "00a83f489ab01dcf"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/28/palmeiras-vencio-1-0-a-estudiantes-de-la-plata-y-se-consagro-campeon-de-la-copa-libertadores",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Palmeiras venció 1-0 a Estudiantes de La Plata y se consagró campeón de la Copa Libertadores",
+   "link": "https://www.filo.news/noticia/2026/11/28/palmeiras-vencio-1-0-a-estudiantes-de-la-plata-y-se-consagro-campeon-de-la-copa-libertadores",
+   "excerpt": "Con un gol del paraguayo Ramón Sosa en el inicio del segundo tiempo, el conjunto paulista extendió la hegemonía brasileña en el certamen continental.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/28/capturadepantalla_2026-11-28_1916045566_re.png",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T19:15-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": false,
+   "article": "c03bd101da619893"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/28/salarios-en-argentina-cuanto-recuperaron-frente-a-la-inflacion-y-por-que-crece-la-preocupacion-por-los-costos",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Salarios en Argentina: cuánto recuperaron frente a la inflación y por qué crece la preocupación por los costos",
+   "link": "https://www.filo.news/noticia/2026/11/28/salarios-en-argentina-cuanto-recuperaron-frente-a-la-inflacion-y-por-que-crece-la-preocupacion-por-los-costos",
+   "excerpt": "Un análisis de estadísticas oficiales muestra que los ingresos mejoraron en promedio desde noviembre de 2023, aunque los trabajadores públicos y privados registrados presentan resultados diferentes.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/28/img1140(1)7735_re.jpg",
+   "day": "2026-11-28",
+   "ts": "2026-11-28T17:51-03:00",
+   "first_seen": "2026-11-28",
+   "og_checked": false,
+   "article": "92295c9f25259a9f"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/11/28/malvinas-el-gobierno-bonaerense-critico-a-milei-tras-el-fallo-del-tribunal-del-mar",
    "source": "Filo.News",
