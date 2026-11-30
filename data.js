@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-11-29T17:59-03:00",
+ "updated": "2026-11-29T23:59-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,12 +65,68 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/11/29/rosario-central-elimino-a-barracas-central-por-penales-y-avanzo-a-semifinales-del-torneo-clausura",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Rosario Central eliminó a Barracas Central por penales y avanzó a semifinales del Torneo Clausura",
+   "link": "https://www.filo.news/noticia/2026/11/29/rosario-central-elimino-a-barracas-central-por-penales-y-avanzo-a-semifinales-del-torneo-clausura",
+   "excerpt": "El Canalla se impuso 3-2 desde los doce pasos tras empatar 2-2 en el Gigante de Arroyito. Axel Werner atajó dos remates y fue protagonista de la clasificación.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/29/2611298063394_re.jpg",
+   "day": "2026-11-29",
+   "ts": "2026-11-29T20:06-03:00",
+   "first_seen": "2026-11-29",
+   "og_checked": false,
+   "article": "182648a0d70cc920"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-el-pp-gano-y-alcanza-la-mayoria-absoluta-junto-a-vox",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Elecciones en España: el PP ganó y alcanza la mayoría absoluta junto a Vox",
+   "link": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-el-pp-gano-y-alcanza-la-mayoria-absoluta-junto-a-vox",
+   "excerpt": "El partido de Alberto Núñez Feijóo se impuso sobre el PSOE de Pedro Sánchez. Con el escrutinio avanzado, la suma de ambas fuerzas supera los 176 diputados necesarios para controlar el Congreso.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/29/20261129t094650z_279769_rc2lxoa1wsbf_rtrmadp_3_spain-election5439_re.jpg",
+   "day": "2026-11-29",
+   "ts": "2026-11-29T19:08-03:00",
+   "first_seen": "2026-11-29",
+   "og_checked": false,
+   "article": "56c4271044139fa3"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1046023",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+   "day": "2026-11-29",
+   "ts": "2026-11-29T18:43-03:00",
+   "first_seen": "2026-11-29",
+   "og_checked": true,
+   "article": "74b1d0fa75d2d4c1"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/11/29/javier-milei-inversiones-reuniones-con-empresarios-y-la-cumbre-del-mercosur-en-su-agenda-semanal",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Javier Milei: inversiones, reuniones con empresarios y la Cumbre del Mercosur en su agenda semanal",
+   "link": "https://www.filo.news/noticia/2026/11/29/javier-milei-inversiones-reuniones-con-empresarios-y-la-cumbre-del-mercosur-en-su-agenda-semanal",
+   "excerpt": "El Presidente participará de la firma del proyecto Argentina LNG, encabezará una nueva ronda de negocios del RIGI y viajará a Montevideo para la reunión de mandatarios del bloque regional.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/11/29/260903825scaled5828_re.jpg",
+   "day": "2026-11-29",
+   "ts": "2026-11-29T18:10-03:00",
+   "first_seen": "2026-11-29",
+   "og_checked": false,
+   "article": "d18c8a4cf5ae0f74"
+  },
+  {
    "id": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-la-participacion-alcanzo-el-68-2-y-marco-un-record-historico",
    "source": "Filo.News",
    "category": "Notis",
-   "title": "Elecciones en España: la participación alcanzó el 68,2% y marcó un récord histórico",
+   "title": "Elecciones en España: el PP lidera el escrutinio y alcanza la mayoría absoluta con Vox y UPN",
    "link": "https://www.filo.news/noticia/2026/11/29/elecciones-en-espana-la-participacion-alcanzo-el-68-2-y-marco-un-record-historico",
-   "excerpt": "La asistencia a las urnas superó los registros anteriores en los primeros avances oficiales. Más de 38 millones de ciudadanos fueron convocados para renovar el Congreso y parte del Senado.",
+   "excerpt": "La asistencia a las urnas superó los registros anteriores en los primeros avances oficiales. Más de 38 millones de ciudadanos fueron convocados para renovar el Congreso y parte del Senado. Con el 65% de los votos contabilizados, el Partido Popular obtiene 134 diputados y suma…",
    "image": "https://assets.dev-filo.dift.io/img/2026/11/29/261129803scaled1427_re.jpg",
    "day": "2026-11-29",
    "ts": "2026-11-29T17:02-03:00",
