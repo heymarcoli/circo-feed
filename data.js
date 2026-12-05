@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-05T15:38-03:00",
+ "updated": "2026-12-05T17:57-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,13 +65,55 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/12/05/milei-volvio-a-apuntar-contra-lula-tras-la-cumbre-del-mercosur-tiembla-la-peroneria",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Milei volvió a apuntar contra Lula tras la Cumbre del Mercosur: “Tiembla la peronería”",
+   "link": "https://www.filo.news/noticia/2026/12/05/milei-volvio-a-apuntar-contra-lula-tras-la-cumbre-del-mercosur-tiembla-la-peroneria",
+   "excerpt": "El Presidente compartió una publicación que cuestiona los índices de pobreza de Brasil y los compara con los de Argentina. El mensaje llega después de las diferencias entre ambos mandatarios durante la reunión regional en Montevideo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/05/72019_3350_re.jpg",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T17:26-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "8a96cfb0805fc8c7"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1050928",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T16:52-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": true,
+   "article": "9e0cf48166f05ad7"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/05/malvinas-una-cadena-britanica-abrio-un-supermercado-y-coloco-un-retrato-de-margaret-thatcher",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Malvinas: una cadena británica abrió un supermercado y colocó un retrato de Margaret Thatcher",
+   "link": "https://www.filo.news/noticia/2026/12/05/malvinas-una-cadena-britanica-abrio-un-supermercado-y-coloco-un-retrato-de-margaret-thatcher",
+   "excerpt": "El presidente ejecutivo de Iceland entregó una imagen firmada de la ex primera ministra británica para exhibir en el local. Además, anunció que no venderán vinos argentinos.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/05/5402__(1)9372_re.jpg",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T15:44-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "4ac209abae3c7e84"
+  },
+  {
    "id": "https://www.filo.news/noticia/2026/12/05/desbarataron-una-red-narco-vinculada-a-dubai-seis-detenidos-y-105-kilos-de-cocaina-secuestrados",
    "source": "Filo.News",
    "category": "Notis",
    "title": "Desbarataron una red narco vinculada a Dubái: seis detenidos y 105 kilos de cocaína secuestrados",
    "link": "https://www.filo.news/noticia/2026/12/05/desbarataron-una-red-narco-vinculada-a-dubai-seis-detenidos-y-105-kilos-de-cocaina-secuestrados",
    "excerpt": "La droga estaba oculta en un contenedor de granos que tenía como destino Italia. La investigación derivó en ocho allanamientos en Buenos Aires y Entre Ríos.",
-   "image": "https://assets.dev-filo.dift.io/img/2026/12/05/undefined",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/05/72017_7907_re.jpg",
    "day": "2026-12-05",
    "ts": "2026-12-05T15:36-03:00",
    "first_seen": "2026-12-05",
