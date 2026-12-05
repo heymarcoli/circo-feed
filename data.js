@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-04T18:15-03:00",
+ "updated": "2026-12-05T00:10-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,48 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.ciperchile.cl/?p=202724",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Rabat se queda y Poduje se va",
+   "link": "https://www.ciperchile.cl/2026/12/04/rabat-se-queda-y-poduje-se-va/?utm_source=rss&utm_medium=rss&utm_campaign=rabat-se-queda-y-poduje-se-va",
+   "excerpt": "La entrada Rabat se queda y Poduje se va se publicó primero en CIPER Chile .",
+   "image": "",
+   "day": "2026-12-04",
+   "ts": "2026-12-04T23:49-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": true,
+   "article": ""
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/04/ricardo-darin-fue-distinguido-como-caballero-de-la-orden-de-las-artes-y-las-letras-de-francia",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Ricardo Darín fue distinguido como Caballero de la Orden de las Artes y las Letras de Francia",
+   "link": "https://www.filo.news/noticia/2026/12/04/ricardo-darin-fue-distinguido-como-caballero-de-la-orden-de-las-artes-y-las-letras-de-francia",
+   "excerpt": "El actor fue galardonado en la embajada de Francia y estuvo acompañado por sus colegas y amigos.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/04/darin2296_re.jpg",
+   "day": "2026-12-04",
+   "ts": "2026-12-04T19:16-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "3bb1bb0aaf10b52d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/04/voluntariado-en-argentina-como-participan-los-jovenes-en-las-redes-de-ayuda-comunitaria",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Voluntariado en Argentina: cómo participan los jóvenes en las redes de ayuda comunitaria",
+   "link": "https://www.filo.news/noticia/2026/12/04/voluntariado-en-argentina-como-participan-los-jovenes-en-las-redes-de-ayuda-comunitaria",
+   "excerpt": "En el marco del Día Internacional del Voluntariado, Cruz Roja Argentina destacó la participación de las juventudes en proyectos territoriales. Actualmente, más de 7.000 personas forman parte de la organización y realizan tareas de prevención, promoción de la salud y…",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/04/diadelos_voluntarios_cruz_roja_(2)7556_re.jpg",
+   "day": "2026-12-04",
+   "ts": "2026-12-04T18:46-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "7d33ed44dc6f7fa4"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/04/facundo-medina-recibio-una-dura-sancion-en-por-pelearse-con-un-rival-en-alemania",
    "source": "Filo.News",
@@ -385,6 +427,20 @@ window.CIRCO = {
    "first_seen": "2026-12-04",
    "og_checked": false,
    "article": ""
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/04/en-la-cumbre-del-mercosur-milei-critico-las-restricciones-y-pidio-cambiar-el-reglamento-del-bloque-regional",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "En la cumbre del MERCOSUR, Milei criticó las restricciones y pidió cambiar el reglamento del bloque regional",
+   "link": "https://www.filo.news/noticia/2026/12/04/en-la-cumbre-del-mercosur-milei-critico-las-restricciones-y-pidio-cambiar-el-reglamento-del-bloque-regional",
+   "excerpt": "El presidente asume hoy la presidencia pro tempore del bloque en medio de fuertes tensiones bilaterales con Brasil y una regió convulsionada.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/04/noname5102_re.png",
+   "day": "2026-12-04",
+   "ts": "2026-12-04T12:37-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "6da78cf79caa9329"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/04/milei",
@@ -22861,34 +22917,6 @@ window.CIRCO = {
    "first_seen": "2026-11-09",
    "og_checked": false,
    "article": ""
-  },
-  {
-   "id": "https://bencorde.com/blog/chatgpt-dots-opinion-72-horas/",
-   "source": "Benjamín Cordero",
-   "category": "Tech + la IA",
-   "title": "ChatGPT Dots después de 72 horas: mi opinión y pruebas reales",
-   "link": "https://bencorde.com/blog/chatgpt-dots-opinion-72-horas/",
-   "excerpt": "Probé ChatGPT Dots con reuniones, un brief impreso y miniaturas de Higgsfield. Qué me sirvió, qué falló y cuándo sigo prefiriendo Codex o Claude Code.",
-   "image": "https://bencorde.com/blog/chatgpt-dots-opinion-72-horas/imagenes/portada.png",
-   "day": "2026-10-05",
-   "ts": "2026-10-05T17:05-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "81d67fee736e62e0"
-  },
-  {
-   "id": "https://theinspiration.com/?p=54668",
-   "source": "The Inspiration",
-   "category": "Publi",
-   "title": "Urban Pixel By Scoobafish",
-   "link": "https://theinspiration.com/2026/10/urban-pixel-by-scoobafish/",
-   "excerpt": "Italian artist Maurizio Sergiusti, aka Scoobafish, turns decommissioned road signs collected in Sardinia into monumental artworks that only reveal themselves from the sky. Called Urban Pixel, the project uses each dented, scratched or rusted sign as a physical pixel – never…",
-   "image": "https://theinspiration.com/wp-content/uploads/urban-pixel-scoobafish-1-1-750x536.webp",
-   "day": "2026-10-05",
-   "ts": "2026-10-05T05:14-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": false,
-   "article": "3cef39385e197154"
   }
  ]
 };
