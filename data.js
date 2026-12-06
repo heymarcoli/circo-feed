@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-06T15:33-03:00",
+ "updated": "2026-12-06T17:58-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,48 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/06/crisis-en-la-industria-textil-cerraron-mas-de-1-100-empresas-y-se-perdieron-casi-30-000-empleos",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Crisis en la industria textil: cerraron más de 1.100 empresas y se perdieron casi 30.000 empleos",
+   "link": "https://www.filo.news/noticia/2026/12/06/crisis-en-la-industria-textil-cerraron-mas-de-1-100-empresas-y-se-perdieron-casi-30-000-empleos",
+   "excerpt": "Un informe de la Fundación ProTejer reveló una caída sostenida de la producción, un aumento récord de las importaciones de ropa y una baja en las inversiones del sector.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/06/2604098331)4873_re.jpg",
+   "day": "2026-12-06",
+   "ts": "2026-12-06T17:36-03:00",
+   "first_seen": "2026-12-06",
+   "og_checked": false,
+   "article": "cb2e131cfd08db8b"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/06/sicarios-de-las-noticias-javier-milei-volvio-a-cuestionar-al-periodismo",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "\"Sicarios de las noticias\": Javier Milei volvió a cuestionar al periodismo",
+   "link": "https://www.filo.news/noticia/2026/12/06/sicarios-de-las-noticias-javier-milei-volvio-a-cuestionar-al-periodismo",
+   "excerpt": "El Presidente compartió una publicación de Federico Sturzenegger en redes sociales y lanzó nuevas críticas contra los medios de comunicación. También apuntó contra Julia Mengolini y María O'Donnell.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/06/5403__(1)8100_re.jpg",
+   "day": "2026-12-06",
+   "ts": "2026-12-06T16:29-03:00",
+   "first_seen": "2026-12-06",
+   "og_checked": false,
+   "article": "ffa7523675edc86b"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1051081",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+   "day": "2026-12-06",
+   "ts": "2026-12-06T16:11-03:00",
+   "first_seen": "2026-12-06",
+   "og_checked": true,
+   "article": "bd448fea8b261105"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/06/inundaciones-en-ecuador-al-menos-40-muertos-por-las-lluvias-asociadas-al-fenomeno-de-el-nino",
    "source": "Filo.News",
@@ -161,6 +203,20 @@ window.CIRCO = {
    "first_seen": "2026-12-06",
    "og_checked": false,
    "article": "cbd96db5dae15e3d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/06/don-osvaldo-debuto-en-huracan-fiesta-popular-de-rock-homenaje-al-indio-y-defensa-de-la-salud-y-la-educacion-publica",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Don Osvaldo debutó en Huracán: fiesta popular de rock, homenaje al Indio y defensa de la salud y la educación pública",
+   "link": "https://www.filo.news/noticia/2026/12/06/don-osvaldo-debuto-en-huracan-fiesta-popular-de-rock-homenaje-al-indio-y-defensa-de-la-salud-y-la-educacion-publica",
+   "excerpt": "La banda de Patricio Santos Fontanet se presentó por primera vez en el estadio de Huracán, con entradas agotadas y una lista colmada de grandes éxitos de Callejeros. El show incluyó un homenaje al Indio Solari, imágenes de Rubén Rada y un discurso en defensa de la salud y la…",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/06/dohuracanadelanto_x_@irishsuarez_-_1312685_re.jpg",
+   "day": "2026-12-06",
+   "ts": "2026-12-06T13:00-03:00",
+   "first_seen": "2026-12-06",
+   "og_checked": false,
+   "article": "c574ead96e251172"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/06/colapinto-finalizo-undecimo-en-el-gp-de-abu-dhabi-y-cerro-la-temporada-en-el-puesto-12-del-campeonato",
