@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-05T17:57-03:00",
+ "updated": "2026-12-05T23:50-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,62 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.theverge.com/?p=1050956",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T19:49-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": true,
+   "article": "97d8b57ecce370c9"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/05/tarjetas-de-credito-el-gobierno-propone-cambios-para-que-los-comercios-puedan-cobrar-antes-sus-ventas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Tarjetas de crédito: el Gobierno propone cambios para que los comercios puedan cobrar antes sus ventas",
+   "link": "https://www.filo.news/noticia/2026/12/05/tarjetas-de-credito-el-gobierno-propone-cambios-para-que-los-comercios-puedan-cobrar-antes-sus-ventas",
+   "excerpt": "La iniciativa forma parte de la Ley de Competitividad Financiera enviada al Congreso. Permitirá negociar los cobros pendientes en el mercado de capitales y buscará reducir los costos de financiación.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/05/72023_2161_re.jpg",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T19:23-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "4791e9e4efd8b0e7"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/05/los-senadores-cobraran-mas-de-usd13-millones-en-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Los senadores cobrarán más de $13 millones en 2027",
+   "link": "https://www.filo.news/noticia/2026/12/05/los-senadores-cobraran-mas-de-usd13-millones-en-2027",
+   "excerpt": "La Cámara alta aplicará en diciembre el último tramo del acuerdo paritario, que se liquidará en enero. Miguel Ángel Pichetto reclamó una actualización para los diputados, pero Martín Menem descartó nuevos aumentos.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/05/72021_9107_re.jpg",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T18:10-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "f6e763d4a6b4258f"
+  },
+  {
+   "id": "yt:video:spxFUe6mCTw",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "The Voice AI Tech Stack Explained",
+   "link": "https://www.youtube.com/shorts/spxFUe6mCTw",
+   "excerpt": "Google's most advanced audio models are LIVE, try them for yourself: Gemini 3.8 Live: https://startup-ideas-pod.link/gemini-3.8-live Gemini 3.5 Transcribe https://startup-ideas-pod.link/gemini-3.5-transcribe Gemini 3.5 Live Translate:…",
+   "image": "https://i4.ytimg.com/vi/spxFUe6mCTw/hqdefault.jpg",
+   "day": "2026-12-05",
+   "ts": "2026-12-05T18:00-03:00",
+   "first_seen": "2026-12-05",
+   "og_checked": false,
+   "article": "8291f3b73c6fb0aa"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/05/milei-volvio-a-apuntar-contra-lula-tras-la-cumbre-del-mercosur-tiembla-la-peroneria",
    "source": "Filo.News",
@@ -742,7 +798,7 @@ window.CIRCO = {
    "category": "Publi",
    "title": "Apple Spotlights Parents With Disabilities Who Excel as Caregivers",
    "link": "https://musebyclios.com/health/apple-spotlights-parents-with-disabilities-who-excel-as-caregivers/?utm_source=rss&utm_medium=rss&utm_campaign=apple-spotlights-parents-with-disabilities-who-excel-as-caregivers",
-   "excerpt": "“Two people are sitting inside a bathtub completely covered in spaghetti sauce, with more sauce splattered across the surrounding walls.” A blind dad concerned about what mischief his kids have gotten up to receives that message from the Live Recognition feature in Apple…",
+   "excerpt": "“Two people are sitting inside a bathtub completely covered in spaghetti sauce, with more sauce splattered across the surrounding walls.” A blind dad concerned about what mischief his kids are up to receives that message from the Live Recognition feature of Apple VoiceOver in…",
    "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/04110519/apple-3.jpg",
    "day": "2026-12-04",
    "ts": "2026-12-04T13:00-03:00",
