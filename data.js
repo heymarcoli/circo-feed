@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-08T18:46-03:00",
+ "updated": "2026-12-08T20:49-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -77,6 +77,20 @@ window.CIRCO = {
    "first_seen": "2026-12-08",
    "og_checked": true,
    "article": "fef119a237aef707"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1052352",
+   "source": "The Verge · Apple",
+   "category": "Mundo Apple",
+   "title": "Apple’s robot HomeView may launch next year",
+   "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+   "excerpt": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&strip=all&crop=0%2C10.761835884455%2C100%2C78.47632823109&w=1200",
+   "day": "2026-12-08",
+   "ts": "2026-12-08T18:25-03:00",
+   "first_seen": "2026-12-08",
+   "og_checked": true,
+   "article": "34961433b6191b92"
   },
   {
    "id": "yt:video:Xiz47XgrRCU",
@@ -416,8 +430,8 @@ window.CIRCO = {
   },
   {
    "id": "https://www.theverge.com/?p=1050689",
-   "source": "The Verge · Apple",
-   "category": "Mundo Apple",
+   "source": "The Verge · Google",
+   "category": "Tech + la IA",
    "title": "Laptops in 2026 are all about the haves and the have-nots",
    "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
    "excerpt": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space…",
