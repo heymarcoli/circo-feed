@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-09T21:37-03:00",
+ "updated": "2026-12-10T00:47-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -378,7 +378,7 @@ window.CIRCO = {
    "category": "Publi",
    "title": "Uber’s Christmas Eve Slice of Life Touts Its Women Preferences Feature",
    "link": "https://musebyclios.com/advertising/ubers-xmas-eve-slice-of-life-puts-womens-preferences-in-focus/?utm_source=rss&utm_medium=rss&utm_campaign=ubers-xmas-eve-slice-of-life-puts-womens-preferences-in-focus",
-   "excerpt": "Yuletide advertising with heart-pounding stop-motion F/X, Hollywood royalty, ’90s nostalgia, super-twisty narratives and drones exploding all over the place? Who needs it! Sometimes, a simple, well-told tale is more than enough to bring out the best in a brand and make viewers…",
+   "excerpt": "Yuletide advertising with heart-pounding stop-motion F/X, Hollywood royalty, ’90s nostalgia, super-twisty narratives and drones exploding all over the place—who needs all that? Sometimes, a simple, well-told tale is enough to boost brands and make viewers tear up for the…",
    "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/09112620/uber3.jpg",
    "day": "2026-12-09",
    "ts": "2026-12-09T13:45-03:00",
@@ -25199,20 +25199,6 @@ window.CIRCO = {
    "first_seen": "2026-11-10",
    "og_checked": false,
    "article": ""
-  },
-  {
-   "id": "https://musebyclios.com/?p=133541",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Matthieu Elkaim Brings His Creative Vision to La Pac as the Production Co.’s Managing Director",
-   "link": "https://musebyclios.com/2-minutes-with/matthieu-elkaim-brings-his-creative-vision-to-la-pac-as-the-production-co-s-managing-director/?utm_source=rss&utm_medium=rss&utm_campaign=matthieu-elkaim-brings-his-creative-vision-to-la-pac-as-the-production-co-s-managing-director",
-   "excerpt": "“Creativity deserves that we fight for it and those who create, every day, whatever the context,” Matthieu Elkaim, the newly-named managing director of French production house La Pac, tells Muse. “A world without creativity would become a very sad world. Often, the most creative…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/12090944/MATT1.jpg",
-   "day": "2026-10-10",
-   "ts": "2026-10-10T10:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "f96a574c6360de1a"
   }
  ]
 };
