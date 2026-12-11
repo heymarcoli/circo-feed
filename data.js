@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-11T00:02-03:00",
+ "updated": "2026-12-11T03:14-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
