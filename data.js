@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-12T00:02-03:00",
+ "updated": "2026-12-12T03:12-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,20 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "yt:video:Y5j_E1g_5r8",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "GPT-6.3 Astra: How I’d Make Money With It",
+   "link": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+   "excerpt": "Alex Finn joins me about three hours after Astra 6.3 came out, and he calls it the best model ever. We show the taste it brings on its own, from an extraction shooter it built off 24 concept images it generated itself to a lemon soda brand it made when I asked for a $10 million…",
+   "image": "https://i2.ytimg.com/vi/Y5j_E1g_5r8/hqdefault.jpg",
+   "day": "2026-12-12",
+   "ts": "2026-12-12T01:20-03:00",
+   "first_seen": "2026-12-12",
+   "og_checked": false,
+   "article": ""
+  },
   {
    "id": "https://www.ciperchile.cl/?p=203001",
    "source": "CIPER",
