@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-12T22:49-03:00",
+ "updated": "2026-12-13T01:56-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -26907,76 +26907,6 @@ window.CIRCO = {
    "first_seen": "2026-11-09",
    "og_checked": true,
    "article": "ae53047763010bc6"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133639",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Let’s Watch Kim Kardashian Order Skims via DoorDash",
-   "link": "https://musebyclios.com/film-tv/lets-watch-kim-kardashian-order-skims-via-doordash/?utm_source=rss&utm_medium=rss&utm_campaign=lets-watch-kim-kardashian-order-skims-via-doordash",
-   "excerpt": "“My nipple bra just arrived!” That might be adland’s line of the week, delivered with glee by Kim Kardashian (who else?) in a clip from OBB Bolded and director Daniel Sachon. For this ad-within-an ad, Kim plays herself (who else?), hyping the availability of her Skims shapewear…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/13144536/kim7.jpg",
-   "day": "2026-10-13",
-   "ts": "2026-10-13T15:30-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "ceb2dd9dc267b40a"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133613",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Ezra Hurwitz and Gap’s Zac Posen Stage Jerome Robbins’ Landmark ‘Opus Jazz’ for Promo",
-   "link": "https://musebyclios.com/music/ezra-hurwitz-and-gaps-zac-posen-stage-jerome-robbins-landmark-opus-jazz-for-promo/?utm_source=rss&utm_medium=rss&utm_campaign=ezra-hurwitz-and-gaps-zac-posen-stage-jerome-robbins-landmark-opus-jazz-for-promo",
-   "excerpt": "Hoping to introduce a new generation of fans to Jerome Robbins’ N.Y. Export: Opus Jazz, the Miami City Ballet (MCB) commissioned director Ezra Hurwitz to create a promo teasing the company’s upcoming presentation of the groundbreaking work as part of this month’s American…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/13122617/MCBGap4-1.jpg",
-   "day": "2026-10-13",
-   "ts": "2026-10-13T13:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "644fdafcc05b007c"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133617",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Mighty Union’s Vaughn Misail: ‘Simplicity Is an Evolving Skill’",
-   "link": "https://musebyclios.com/2-minutes-with/mighty-unions-vaughn-misail-simplicity-is-an-evolving-skill/?utm_source=rss&utm_medium=rss&utm_campaign=mighty-unions-vaughn-misail-simplicity-is-an-evolving-skill",
-   "excerpt": "Vaughn Misail credits the legendary Stan Lee as a key inspiration early on. “The creativity, the ability to connect with a target audience, the passion and enthusiasm with which he made and promoted content … it showed me that any idea, no matter how outlandish it might first…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/14093426/Vaughn-Misail.png",
-   "day": "2026-10-13",
-   "ts": "2026-10-13T12:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "704782a63530fd86"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133612",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Orange Makes Scam Calls Sound Like Irritating Music",
-   "link": "https://musebyclios.com/music/orange-makes-scam-calls-sound-like-irritating-music-to-your-ears/?utm_source=rss&utm_medium=rss&utm_campaign=orange-makes-scam-calls-sound-like-irritating-music-to-your-ears",
-   "excerpt": "Scams, phishing expeditions, fraudulent notifications about parcels that don’t exist. Each contributes a discordant note to the tech-driven symphony of daily life. French telco Orange coins the term “Scamcophony” to describe such irritations and weaves assorted beeps, bloops,…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/13093934/scam-3.jpg",
-   "day": "2026-10-13",
-   "ts": "2026-10-13T11:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "ceb3958fefa2832d"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133603",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Self Expressions: Agency Promos From Around the Globe",
-   "link": "https://musebyclios.com/worldviews/self-expressions-agency-promos-from-around-the-globe/?utm_source=rss&utm_medium=rss&utm_campaign=self-expressions-agency-promos-from-around-the-globe",
-   "excerpt": "Here, we look at the ways some notable agencies pitch themselves to clients and prospective employees. Thanks to Muse sibling Ads of the World for the selections. Agency: La Caseta ‘Because 20 Years Is Nothing, and It’s Everything.’Twenty years is several lifetimes in adland.…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/12143109/self-1.jpg",
-   "day": "2026-10-13",
-   "ts": "2026-10-13T06:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "0752f7322dfbf79b"
   }
  ]
 };
