@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-13T22:34-03:00",
+ "updated": "2026-12-14T01:00-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -27215,48 +27215,6 @@ window.CIRCO = {
    "first_seen": "2026-11-09",
    "og_checked": true,
    "article": "03be10db1304932a"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133687",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Why Agencies Must Take the Brief ‘a Step Beyond’",
-   "link": "https://musebyclios.com/musings/why-agencies-must-take-the-brief-a-step-beyond-to-help-brands-anticipate-whats-next/?utm_source=rss&utm_medium=rss&utm_campaign=why-agencies-must-take-the-brief-a-step-beyond-to-help-brands-anticipate-whats-next",
-   "excerpt": "The partnership between an agency and brand is the foundation of the whole industry’s success. Agencies want to be embedded in the client’s business and fully understand their makeup to make the best decisions. Brands want agencies that will support their vision. Both sides want…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/14163321/py.jpeg",
-   "day": "2026-10-14",
-   "ts": "2026-10-14T17:30-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "1fcc1de1656ce192"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133673",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Creative Marketers Have No Time to Think Since Turning Their Cameras Inward",
-   "link": "https://musebyclios.com/musings/creative-marketers-have-no-time-to-think-since-turning-their-cameras-inward/?utm_source=rss&utm_medium=rss&utm_campaign=creative-marketers-have-no-time-to-think-since-turning-their-cameras-inward",
-   "excerpt": "Turning our cameras to face ourselves—inward instead of outward toward the wider world—has taken a heavy toll on creativity. For years, we trained our lenses on others, at things worth noticing. Then, around 2010, the phone grew a second lens, effectively allowing us to change…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/14122243/phone.jpg",
-   "day": "2026-10-14",
-   "ts": "2026-10-14T13:15-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "5e10b647cd6cdc79"
-  },
-  {
-   "id": "https://musebyclios.com/?p=133651",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "How Entrepreneur Jenny Stojkovic Helped Create an App That Lets Her Blind Dad ‘See’ the World Around Him",
-   "link": "https://musebyclios.com/health/how-pioneering-entrepreneur-jenny-stojkovic-helped-create-an-app-that-lets-her-blind-dad-see-the-world-around-him/?utm_source=rss&utm_medium=rss&utm_campaign=how-pioneering-entrepreneur-jenny-stojkovic-helped-create-an-app-that-lets-her-blind-dad-see-the-world-around-him",
-   "excerpt": "Entrepreneur, investor and digital pioneer Jenny Stojkovic has spent over a decade shaping the intersection of technology, policy and media. She is recognized as one of the most influential venture capitalists and voices in tech. When it comes to AI companies, Jenny doesn’t…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/13193733/Jenny-Stojkovic.jpg",
-   "day": "2026-10-14",
-   "ts": "2026-10-14T09:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "ae53047763010bc6"
   }
  ]
 };
