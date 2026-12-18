@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-18T13:04-03:00",
+ "updated": "2026-12-18T14:54-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,6 +65,62 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/12/18/cordoba-un-adolescente-ingreso-armado-a-una-escuela-disparo-y-murio-dentro-del-establecimiento",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Córdoba: un adolescente ingresó armado a una escuela, disparó y murió dentro del establecimiento",
+   "link": "https://www.filo.news/noticia/2026/12/18/cordoba-un-adolescente-ingreso-armado-a-una-escuela-disparo-y-murio-dentro-del-establecimiento",
+   "excerpt": "El hecho ocurrió en una institución PROA de Cruz del Eje. No se registraron otras personas heridas y la Justicia investiga la procedencia del arma utilizada.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/18/undefined",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T14:34-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": false,
+   "article": "916e6d2d91856bc9"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/18/ypf-denuncio-un-intento-de-atentado-en-su-sede-de-puerto-madero-presupuesto-2027-el-gobierno-consiguio-los-votos-en-el-senado-tras-acordar-mas-fondos-para-las-universidades-la-despedida-de-tevez-en-la-bombonera-y-mucho-mas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "YPF denunció un intento de atentado en su sede de Puerto Madero; Presupuesto 2027: el Gobierno consiguió los votos en el Senado tras acordar más fondos para las universidades; La despedida de Tevez en La Bombonera y mucho más...",
+   "link": "https://www.filo.news/noticia/2026/12/18/ypf-denuncio-un-intento-de-atentado-en-su-sede-de-puerto-madero-presupuesto-2027-el-gobierno-consiguio-los-votos-en-el-senado-tras-acordar-mas-fondos-para-las-universidades-la-despedida-de-tevez-en-la-bombonera-y-mucho-mas",
+   "excerpt": "Enterate las principales noticias del día en este breve resumen que hicimos especialmente para vos. Actualidad, deportes, cines y series, espectáculos y todo lo que tenés que saber.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/18/ypf7793_re.jpg",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T14:25-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": false,
+   "article": "d1b7c291c3a7849f"
+  },
+  {
+   "id": "https://www.applesfera.com/tutoriales/dictado-mac-funciona-fatal-claude-acaba-traer-suyo-funciona-cualquier-app-gratis",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "El dictado del Mac funciona fatal. Claude acaba de traer el suyo (funciona en cualquier app) y es gratis",
+   "link": "https://www.applesfera.com/tutoriales/dictado-mac-funciona-fatal-claude-acaba-traer-suyo-funciona-cualquier-app-gratis",
+   "excerpt": "El dictado del Mac… sinceramente, no funciona muy bien. Tenemos prácticamente el mismo dictado que ya usaba yo en un Mac que ni siquiera tenía pantalla Retina. Y estamos a las puertas de 2027. Hay que hablar alto, ir muy despacio y ni se te ocurra equivocarte , porque aun así te…",
+   "image": "https://i.blogs.es/a05f9a/dictacdo-mac/1024_2000.jpeg",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T14:01-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": false,
+   "article": "7876bdcb3c05c88c"
+  },
+  {
+   "id": "yt:video:ei66ioxvD6s",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "Does your business get better with AI?",
+   "link": "https://www.youtube.com/shorts/ei66ioxvD6s",
+   "excerpt": "Alex Finn joins me to show agentusecases.ai, a directory of AI agent use cases that his GrokBot agent builds, markets, and improves on its own. It made $1,800 last month and grew a newsletter to about 6,000 subscribers, and Alex puts his total time on it at about 25 minutes. He…",
+   "image": "https://i2.ytimg.com/vi/ei66ioxvD6s/hqdefault.jpg",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T13:52-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": false,
+   "article": "fbbdd68edf802a64"
+  },
+  {
    "id": "https://www.applesfera.com/apple-tv/apple-tv-acaba-renovar-dos-sus-series-fondo-armario-muy-buenas-criticas",
    "source": "Applesfera",
    "category": "Mundo Apple",
@@ -79,6 +135,20 @@ window.CIRCO = {
    "article": "42ae4f387fbd25c9"
   },
   {
+   "id": "https://musebyclios.com/?p=135547",
+   "source": "Muse by Clio",
+   "category": "Publi",
+   "title": "Verizon’s Saucy Scrooge Tops Our List of the Year’s Best Holiday Ads",
+   "link": "https://musebyclios.com/advertising/verizons-saucy-scrooge-spoof-tops-our-list-of-the-years-best-holiday-ads/?utm_source=rss&utm_medium=rss&utm_campaign=verizons-saucy-scrooge-spoof-tops-our-list-of-the-years-best-holiday-ads",
+   "excerpt": "Jonathan Bailey’s smoldering Scrooge won the hearts of Clio staffers, easily outpacing the rest of the field in our vote for the best holiday commercials of 2026. Well played, former sexiest man alive! We unwrap our 12 favorite seasonal spots below. Best: For Verizon, Jonathan…",
+   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/18112859/HOME-2.jpg",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T13:00-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": true,
+   "article": "810e5cfb7ae20fbe"
+  },
+  {
    "id": "https://www.ciperchile.cl/?p=203176",
    "source": "CIPER",
    "category": "Notis",
@@ -91,6 +161,20 @@ window.CIRCO = {
    "first_seen": "2026-12-18",
    "og_checked": true,
    "article": "89a87881f58a138e"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/18/alerta-roja-en-el-litoral-por-tormentas-y-naranja-y-amarilla-en-varias-provincias",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Alerta roja en el Litoral por tormentas, y naranja y amarilla en varias provincias",
+   "link": "https://www.filo.news/noticia/2026/12/18/alerta-roja-en-el-litoral-por-tormentas-y-naranja-y-amarilla-en-varias-provincias",
+   "excerpt": "El Servicio Meteorológico Nacional emitió avisos de variada intensidad para distintos puntos del país durante el fin de semana.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/18/alertameteorolgica1239_re.jpg",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T12:50-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": false,
+   "article": "4fa936eadac9290d"
   },
   {
    "id": "https://www.ciperchile.cl/?p=203180",
@@ -379,7 +463,7 @@ window.CIRCO = {
    "title": "Apple Pay — Market Mayhem",
    "link": "https://theinspiration.com/2026/12/apple-pay-market-mayhem/",
    "excerpt": "Apple Pay turns an ordinary trip to the corner shop into a full-blown kung-fu showdown in a film directed by Edgar Wright, the filmmaker behind Baby Driver and Shaun of the Dead. When a man fleeing a gang ducks into a shop, he starts grabbing everyday products to use as weapons…",
-   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/64931-5697d4cb.jpg",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/64836-1e6511b5.jpg",
    "day": "2026-12-18",
    "ts": "2026-12-18T06:53-03:00",
    "first_seen": "2026-12-18",
@@ -1339,20 +1423,6 @@ window.CIRCO = {
    "article": ""
   },
   {
-   "id": "https://www.applesfera.com/apple-tv/protagonista-pluribus-ha-dado-entrevista-hay-pistas-su-segunda-temporada-como-peliculas",
-   "source": "Applesfera",
-   "category": "Mundo Apple",
-   "title": "La segunda temporada de 'Pluribus' apunta a ser una auténtica locura. Su protagonista acaba de dar algunas pistas",
-   "link": "https://www.applesfera.com/apple-tv/protagonista-pluribus-ha-dado-entrevista-hay-pistas-su-segunda-temporada-como-peliculas",
-   "excerpt": "Intenso es como mejor se puede definir el rodaje de la segunda temporada de 'Pluribus' al hilo de la última entrevista de Rhea Seehorn. La actriz que encarna a Carol en la ficción de Vince Gilligan se sentó esta semana con el cómico Jimmy Kimmel y dejó varios titulares sobre lo…",
-   "image": "https://i.blogs.es/794f5e/pluribus/1024_2000.jpeg",
-   "day": "2026-12-17",
-   "ts": "2026-12-17T07:00-03:00",
-   "first_seen": "2026-12-17",
-   "og_checked": false,
-   "article": "3a2853997f28b49f"
-  },
-  {
    "id": "https://www.reasonwhy.es/actualidad/filmin-sesiones-cine-emision-lineal-peliculas",
    "source": "Reason Why",
    "category": "Publi",
@@ -1365,6 +1435,20 @@ window.CIRCO = {
    "first_seen": "2026-12-17",
    "og_checked": false,
    "article": "67ce3321259c4fb9"
+  },
+  {
+   "id": "https://www.applesfera.com/apple-tv/protagonista-pluribus-ha-dado-entrevista-hay-pistas-su-segunda-temporada-como-peliculas",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "La segunda temporada de 'Pluribus' apunta a ser una auténtica locura. Su protagonista acaba de dar algunas pistas",
+   "link": "https://www.applesfera.com/apple-tv/protagonista-pluribus-ha-dado-entrevista-hay-pistas-su-segunda-temporada-como-peliculas",
+   "excerpt": "Intenso es como mejor se puede definir el rodaje de la segunda temporada de 'Pluribus' al hilo de la última entrevista de Rhea Seehorn. La actriz que encarna a Carol en la ficción de Vince Gilligan se sentó esta semana con el cómico Jimmy Kimmel y dejó varios titulares sobre lo…",
+   "image": "https://i.blogs.es/794f5e/pluribus/1024_2000.jpeg",
+   "day": "2026-12-17",
+   "ts": "2026-12-17T07:00-03:00",
+   "first_seen": "2026-12-17",
+   "og_checked": false,
+   "article": "3a2853997f28b49f"
   },
   {
    "id": "https://www.reasonwhy.es/actualidad/dropbox-almacenamiento-colaboracion-cancion-sonidos-nueva-york",
