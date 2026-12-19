@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-19T14:22-03:00",
+ "updated": "2026-12-19T18:46-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,90 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/mercado-de-pases-de-river-los-cuatro-jugadores-que-podrian-dejar-el-club-despues-del-trofeo-de-campeones",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Mercado de pases de River: los cuatro jugadores que podrían dejar el club después del Trofeo de Campeones",
+   "link": "https://www.filo.news/noticia/2026/12/19/mercado-de-pases-de-river-los-cuatro-jugadores-que-podrian-dejar-el-club-despues-del-trofeo-de-campeones",
+   "excerpt": "El Millonario cerrará el año frente a Belgrano de Córdoba y comenzará a definir su plantel para 2027. Entre los posibles cambios aparecen un préstamo que vence, decisiones futbolísticas y la necesidad de liberar cupos de extranjeros.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/2605279182319_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T18:28-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "84ec18be209aa43c"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/fin-del-cepo-cambiario-en-argentina-que-condiciones-plantea-el-fmi-y-cuando-podria-levantarse",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Fin del cepo cambiario en Argentina: qué condiciones plantea el FMI y cuándo podría levantarse",
+   "link": "https://www.filo.news/noticia/2026/12/19/fin-del-cepo-cambiario-en-argentina-que-condiciones-plantea-el-fmi-y-cuando-podria-levantarse",
+   "excerpt": "El organismo proyectó que la eliminación total de las restricciones podría concretarse entre 2028 y 2030. La acumulación de reservas y el acceso al financiamiento externo serán determinantes.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/261119822scaled6359_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T17:23-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "ce6f45af8ba897c7"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/murio-luis-landriscina-a-los-91-anos-uno-de-los-grandes-referentes-del-humor-y-la-cultura-popular-argentina",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Murió Luis Landriscina a los 91 años, uno de los grandes referentes del humor y la cultura popular argentina",
+   "link": "https://www.filo.news/noticia/2026/12/19/murio-luis-landriscina-a-los-91-anos-uno-de-los-grandes-referentes-del-humor-y-la-cultura-popular-argentina",
+   "excerpt": "El artista chaqueño falleció el día de su cumpleaños. A lo largo de su trayectoria, llevó las historias, los personajes y las costumbres del interior del país a la radio, la televisión, el teatro y el cine.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/2612194298782_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T15:44-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "eb6fb0fdb7df50bd"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/jorge-macri-defendio-su-politica-de-seguridad-y-rechazo-las-criticas-de-mano-dura-contra-su-gestion",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Jorge Macri defendió su política de seguridad y rechazó las críticas de “mano dura” contra su gestión",
+   "link": "https://www.filo.news/noticia/2026/12/19/jorge-macri-defendio-su-politica-de-seguridad-y-rechazo-las-criticas-de-mano-dura-contra-su-gestion",
+   "excerpt": "Durante el desfile por el décimo aniversario de las fuerzas porteñas, el jefe de Gobierno hizo un balance de las medidas contra el delito y los operativos en el espacio público.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/720345242_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T15:38-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "0210e2e5e70d354c"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/ciudad-de-buenos-aires-celebra-la-16a-edicion-de-la-noche-de-las-librerias-con-un-homenaje-a-borges",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Ciudad de Buenos Aires celebra la 16ª edición de la noche de las librerías con un homenaje a Borges",
+   "link": "https://www.filo.news/noticia/2026/12/19/ciudad-de-buenos-aires-celebra-la-16a-edicion-de-la-noche-de-las-librerias-con-un-homenaje-a-borges",
+   "excerpt": "La tradicional jornada cultural se desarrollará este sábado sobre la avenida Corrientes y en 13 barrios porteños, con más de 70 actividades gratuitas, descuentos y espectáculos en vivo hasta la madrugada.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/4irqb4h3v2000x1500_17441_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T14:53-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "1f8d84fc71a2ca98"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/naufragio-de-migrantes-en-italia-ya-son-19-los-muertos-frente-a-las-costas-de-lampedusa",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Naufragio de migrantes en Italia: ya son 19 los muertos frente a las costas de Lampedusa",
+   "link": "https://www.filo.news/noticia/2026/12/19/naufragio-de-migrantes-en-italia-ya-son-19-los-muertos-frente-a-las-costas-de-lampedusa",
+   "excerpt": "Entre los últimos cuatro cuerpos recuperados se encuentran los de dos niños. Los equipos de rescate continúan con la búsqueda de posibles desaparecidos, mientras 32 sobrevivientes reciben asistencia.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/720313585_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T14:23-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "9df79b6722b8dfe1"
+  },
   {
    "id": "https://www.applesfera.com/curiosidades/marca-intento-reinventar-algo-que-apple-demostro-hace-27-anos-ibook",
    "source": "Applesfera",
@@ -709,20 +793,6 @@ window.CIRCO = {
    "article": "810e5cfb7ae20fbe"
   },
   {
-   "id": "https://www.filo.news/noticia/2026/12/18/causa-vialidad-retiraron-la-tobillera-electronica-a-cristina-kirchner",
-   "source": "Filo.News",
-   "category": "Notis",
-   "title": "Causa Vialidad: retiraron la tobillera electrónica a Cristina Kirchner",
-   "link": "https://www.filo.news/noticia/2026/12/18/causa-vialidad-retiraron-la-tobillera-electronica-a-cristina-kirchner",
-   "excerpt": "Además de quitar el sistema de vigilancia, la Cámara Federal de Casación Penal habilitó que la ex presidenta reciba visitas sin autorización previa.",
-   "image": "https://assets.dev-filo.dift.io/img/2026/12/18/filo1325742_re.png",
-   "day": "2026-12-18",
-   "ts": "2026-12-18T12:55-03:00",
-   "first_seen": "2026-12-18",
-   "og_checked": false,
-   "article": "15321d4d739b18ec"
-  },
-  {
    "id": "https://www.ciperchile.cl/?p=203176",
    "source": "CIPER",
    "category": "Notis",
@@ -735,6 +805,20 @@ window.CIRCO = {
    "first_seen": "2026-12-18",
    "og_checked": true,
    "article": "89a87881f58a138e"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/18/causa-vialidad-retiraron-la-tobillera-electronica-a-cristina-kirchner",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Causa Vialidad: retiraron la tobillera electrónica a Cristina Kirchner",
+   "link": "https://www.filo.news/noticia/2026/12/18/causa-vialidad-retiraron-la-tobillera-electronica-a-cristina-kirchner",
+   "excerpt": "Además de quitar el sistema de vigilancia, la Cámara Federal de Casación Penal habilitó que la ex presidenta reciba visitas sin autorización previa.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/18/filo1325742_re.png",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T12:55-03:00",
+   "first_seen": "2026-12-18",
+   "og_checked": false,
+   "article": "15321d4d739b18ec"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/18/alerta-roja-en-el-litoral-por-tormentas-y-naranja-y-amarilla-en-varias-provincias",
@@ -1034,7 +1118,7 @@ window.CIRCO = {
    "id": "https://theinspiration.com/?p=64834",
    "source": "The Inspiration",
    "category": "Publi",
-   "title": "Apple Pay — Market Mayhem",
+   "title": "Apple Pay — Market Mayhem By TBWA\\Media Arts Lab",
    "link": "https://theinspiration.com/2026/12/apple-pay-market-mayhem/",
    "excerpt": "Apple Pay turns an ordinary trip to the corner shop into a full-blown kung-fu showdown in a film directed by Edgar Wright, the filmmaker behind Baby Driver and Shaun of the Dead. When a man fleeing a gang ducks into a shop, he starts grabbing everyday products to use as weapons…",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/64836-1e6511b5.jpg",
@@ -5497,6 +5581,20 @@ window.CIRCO = {
    "article": ""
   },
   {
+   "id": "https://theinspiration.com/?p=65983",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Channel 4 — Dirty Business By 4Creative, London",
+   "link": "https://theinspiration.com/2026/12/channel-4-dirty-business-by-4creative-london/",
+   "excerpt": "Please visit: 4creative.co.uk The post Channel 4 — Dirty Business By 4Creative, London appeared first on THEINSPIRATION.COM .",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/65984-1ffe716b.jpg",
+   "day": "2026-12-11",
+   "ts": "2026-12-11T22:00-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": ""
+  },
+  {
    "id": "https://www.ciperchile.cl/?p=203001",
    "source": "CIPER",
    "category": "Notis",
@@ -6237,6 +6335,20 @@ window.CIRCO = {
    "first_seen": "2026-12-12",
    "og_checked": false,
    "article": "66694a301bb29df7"
+  },
+  {
+   "id": "https://theinspiration.com/?p=65925",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Women For Change — The Unburied Casket By Edelman, Johannesburg",
+   "link": "https://theinspiration.com/2026/12/women-for-change-the-unburied-casket-by-edelman-johannesburg/",
+   "excerpt": "Please visit: edelman.com The post Women For Change — The Unburied Casket By Edelman, Johannesburg appeared first on THEINSPIRATION.COM .",
+   "image": "",
+   "day": "2026-12-11",
+   "ts": "2026-12-11T02:07-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": true,
+   "article": ""
   },
   {
    "id": "https://www.ciperchile.cl/?p=202972",
@@ -7665,6 +7777,20 @@ window.CIRCO = {
    "first_seen": "2026-12-09",
    "og_checked": false,
    "article": "68120fa89a1eb58b"
+  },
+  {
+   "id": "https://theinspiration.com/?p=65901",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Visa France — The Feathered Lamb By Marcel, Paris",
+   "link": "https://theinspiration.com/2026/12/visa-france-the-feathered-lamb-by-marcel-paris/",
+   "excerpt": "Please visit: marcelww.com The post Visa France — The Feathered Lamb By Marcel, Paris appeared first on THEINSPIRATION.COM .",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/65902-538a4726.jpg",
+   "day": "2026-12-09",
+   "ts": "2026-12-09T08:29-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": ""
   },
   {
    "id": "https://www.theverge.com/?p=1052708",
@@ -9109,6 +9235,20 @@ window.CIRCO = {
    "article": "e933a672adc7e83f"
   },
   {
+   "id": "https://theinspiration.com/?p=65788",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Volvo Cars — The Volvo Cars Safety Standard By Volvo Gothenburg",
+   "link": "https://theinspiration.com/2026/12/volvo-cars-the-volvo-cars-safety-standard-by-volvo-gothenburg/",
+   "excerpt": "The post Volvo Cars — The Volvo Cars Safety Standard By Volvo Gothenburg appeared first on THEINSPIRATION.COM .",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/65789-f4c7c349.jpg",
+   "day": "2026-12-06",
+   "ts": "2026-12-06T01:24-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": ""
+  },
+  {
    "id": "https://www.filo.news/noticia/2026/12/05/una-calle-de-comodoro-py-llevara-el-nombre-de-alberto-nisman-donde-queda-y-por-que-cambiara",
    "source": "Filo.News",
    "category": "Notis",
@@ -9526,6 +9666,20 @@ window.CIRCO = {
    "ts": "2026-12-04T23:49-03:00",
    "first_seen": "2026-12-05",
    "og_checked": true,
+   "article": ""
+  },
+  {
+   "id": "https://theinspiration.com/?p=65986",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Toyota — Escape Vehicle By Ogilvy, Athens",
+   "link": "https://theinspiration.com/2026/12/toyota-escape-vehicle-by-ogilvy-athens/",
+   "excerpt": "Please visit: ogilvy.com The post Toyota — Escape Vehicle By Ogilvy, Athens appeared first on THEINSPIRATION.COM .",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/65987-79f7b729.jpg",
+   "day": "2026-12-04",
+   "ts": "2026-12-04T21:20-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
    "article": ""
   },
   {
