@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-19T12:22-03:00",
+ "updated": "2026-12-19T14:22-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,90 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.applesfera.com/curiosidades/marca-intento-reinventar-algo-que-apple-demostro-hace-27-anos-ibook",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Una marca intentó reinventar algo que Apple ya demostró hace 27 años con el iBook",
+   "link": "https://www.applesfera.com/curiosidades/marca-intento-reinventar-algo-que-apple-demostro-hace-27-anos-ibook",
+   "excerpt": "Comprobar que Apple ha marcado el rumbo del diseño tecnológico no es difícil. Solo hace falta ver cómo la industria sigue rescatando ideas que nacieron en Cupertino hace décadas , a veces vendiéndolas como grandes ocurrencias modernas. Uno de los ejemplos más curiosos de los…",
+   "image": "https://i.blogs.es/98ca3a/ibook/1024_2000.jpeg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T14:01-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "58111a456f735138"
+  },
+  {
+   "id": "https://www.applesfera.com/seleccion/alternativas-baratas-al-airtag-funcionan-hay-que-saber-elegir-bien",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Las alternativas baratas al AirTag funcionan, pero hay que saber elegir bien",
+   "link": "https://www.applesfera.com/seleccion/alternativas-baratas-al-airtag-funcionan-hay-que-saber-elegir-bien",
+   "excerpt": "Los localizadores como el AirTag son algo así como un seguro. No son útiles en la mayoría del tiempo, pero uno se alegra cuando sucede un accidente . Perder las llaves, la maleta e incluso al perro son circunstancias en las que se agradece. El de Apple no es que sea caro (35…",
+   "image": "https://i.blogs.es/4f0fb7/airtag-y-ugreen/1024_2000.jpeg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T13:01-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "c9291b674164aa28"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/resumen-hablo-marin-luego-de-encontrarse-el-paquete-explosivo-17-heridos-en-un-choque-hoy-river-vs-belgrano",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Resumen: Habló Marin luego de encontrarse el paquete explosivo - 17 heridos en un choque - Hoy River vs Belgrano",
+   "link": "https://www.filo.news/noticia/2026/12/19/resumen-hablo-marin-luego-de-encontrarse-el-paquete-explosivo-17-heridos-en-un-choque-hoy-river-vs-belgrano",
+   "excerpt": "Enterate las principales noticias del día en este breve resumen que hicimos especialmente para vos. Actualidad, deportes, cines y series, espectáculos y todo lo que tenés que saber.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/12377806856_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T13:00-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "89ca26a052ab658a"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/karina-milei-agasajara-a-los-legisladores-oficialistas-para-celebrar-la-labor-parlamentaria-y-proyectar-la-reeleccion",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Karina Milei agasajará a los legisladores oficialistas para celebrar la labor parlamentaria y proyectar la reelección",
+   "link": "https://www.filo.news/noticia/2026/12/19/karina-milei-agasajara-a-los-legisladores-oficialistas-para-celebrar-la-labor-parlamentaria-y-proyectar-la-reeleccion",
+   "excerpt": "La secretaria general de la Presidencia encabezará el próximo lunes una cena en Villa Urquiza junto a Patricia Bullrich y Martín Menem, en reconocimiento a las leyes sancionadas durante el año.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/capturadepantalla_2026-12-19_1330002949_re.png",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T12:51-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "02f9b668ee02fff6"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/estados-unidos-planifica-al-mas-alto-nivel-una-posible-operacion-militar-en-cuba",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Estados Unidos planifica al más alto nivel una posible operación militar en Cuba",
+   "link": "https://www.filo.news/noticia/2026/12/19/estados-unidos-planifica-al-mas-alto-nivel-una-posible-operacion-militar-en-cuba",
+   "excerpt": "Según reveló CNN, el Pentágono analiza el despliegue de fuerzas especiales mientras Donald Trump advierte sobre cambios \"dramáticos y positivos\" en la isla en menos de dos años.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/capturadepantalla_2026-12-19_1308283728_re.png",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T11:55-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "278baf407260da4d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/chocaron-un-colectivo-de-la-linea-102-y-un-camion-en-recoleta-y-17-personas-resultaron-heridas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Chocaron un colectivo de la línea 102 y un camión en recoleta y 17 personas resultaron heridas",
+   "link": "https://www.filo.news/noticia/2026/12/19/chocaron-un-colectivo-de-la-linea-102-y-un-camion-en-recoleta-y-17-personas-resultaron-heridas",
+   "excerpt": "El siniestro ocurrió este sábado por la mañana en el cruce de Santa Fe y Paraná; el SAME desplegó 11 ambulancias y derivó a 15 afectados a cuatro hospitales porteños.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/capturadepantalla_2026-12-19_1223218573_re.png",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T10:53-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "3ef3dc18a16b102c"
+  },
   {
    "id": "https://musebyclios.com/?p=135573",
    "source": "Muse by Clio",
