@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-19T18:46-03:00",
+ "updated": "2026-12-19T21:11-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,34 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/deportivo-madryn-hizo-historia-vencio-a-colon-y-ascendio-por-primera-vez-a-la-primera-division",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Deportivo Madryn hizo historia: venció a Colón y ascendió por primera vez a la Primera División",
+   "link": "https://www.filo.news/noticia/2026/12/19/deportivo-madryn-hizo-historia-vencio-a-colon-y-ascendio-por-primera-vez-a-la-primera-division",
+   "excerpt": "El conjunto chubutense se impuso por 3-2 en el estadio Abel Sastre y cerró la serie con un global de 4-3. De esta manera, acompañará a Godoy Cruz en la máxima categoría del fútbol argentino en 2027.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/saveclip.app95810402614428253947289256108790925800282336n2482_re.png",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T20:31-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "3f2ce828872e0cf8"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/19/operativo-sol-2026-2027-como-se-distribuiran-los-mas-de-30-000-policias-durante-el-verano-en-buenos-aires",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Operativo Sol 2026-2027: cómo se distribuirán los más de 30.000 policías durante el verano en Buenos Aires",
+   "link": "https://www.filo.news/noticia/2026/12/19/operativo-sol-2026-2027-como-se-distribuiran-los-mas-de-30-000-policias-durante-el-verano-en-buenos-aires",
+   "excerpt": "El despliegue alcanzará a 79 localidades de 55 municipios bonaerenses. Los refuerzos llegarán en dos etapas y abarcarán destinos turísticos de la costa atlántica, las sierras y el interior provincial.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/19/720352893_re.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T19:31-03:00",
+   "first_seen": "2026-12-19",
+   "og_checked": false,
+   "article": "b6a12cd6fc520de5"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/19/mercado-de-pases-de-river-los-cuatro-jugadores-que-podrian-dejar-el-club-despues-del-trofeo-de-campeones",
    "source": "Filo.News",
