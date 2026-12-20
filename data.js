@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-20T14:31-03:00",
+ "updated": "2026-12-20T18:58-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,90 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/paro-de-la-cgt-y-ate-del-lunes-21-de-diciembre-que-servicios-estaran-afectados-y-como-funcionara-el-transporte",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Paro de la CGT y ATE del lunes 21 de diciembre: qué servicios estarán afectados y cómo funcionará el transporte",
+   "link": "https://www.filo.news/noticia/2026/12/20/paro-de-la-cgt-y-ate-del-lunes-21-de-diciembre-que-servicios-estaran-afectados-y-como-funcionara-el-transporte",
+   "excerpt": "La central obrera realizará un cese de actividades de cuatro horas, mientras que el gremio estatal convocó a una huelga de 24 horas con movilización. Las diferencias entre ambas medidas profundizaron la interna sindical.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/2612205227026_re.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T18:45-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "09fcd0131a433caf"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/tarifas-en-el-amba-cuanto-cuesta-la-canasta-de-servicios-publicos-tras-un-aumento-del-1016-en-tres-anos",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Tarifas en el AMBA: cuánto cuesta la canasta de servicios públicos tras un aumento del 1016% en tres años",
+   "link": "https://www.filo.news/noticia/2026/12/20/tarifas-en-el-amba-cuanto-cuesta-la-canasta-de-servicios-publicos-tras-un-aumento-del-1016-en-tres-anos",
+   "excerpt": "En diciembre, un hogar sin subsidios necesitó $309.766 para cubrir los gastos de luz, gas, agua y transporte. El monto representa un incremento interanual del 68%, por encima de la inflación estimada.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/2606295057473_re.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T17:39-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "8e885fd51427ca87"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/el-petroleo-impulso-el-superavit-comercial-de-la-argentina-que-podria-superar-los-ususd30-000-millones-en-2026",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El petróleo impulsó el superávit comercial de la Argentina, que podría superar los US$30.000 millones en 2026",
+   "link": "https://www.filo.news/noticia/2026/12/20/el-petroleo-impulso-el-superavit-comercial-de-la-argentina-que-podria-superar-los-ususd30-000-millones-en-2026",
+   "excerpt": "La balanza de bienes registró un saldo positivo de US$3259 millones durante el último mes. Según ABECEB, el sector energético explicó el 84% del crecimiento de las exportaciones.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/2603228138702_re.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T16:48-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "76233669587edc2d"
+  },
+  {
+   "id": "https://www.ciperchile.cl/?p=203233",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Joselo Osses: “Creo que nuestra música también es resistencia a lo que estamos viviendo”",
+   "link": "https://www.ciperchile.cl/2026/12/20/joselo-osses-creo-que-nuestra-musica-tambien-es-resistencia-a-lo-que-estamos-viviendo/?utm_source=rss&utm_medium=rss&utm_campaign=joselo-osses-creo-que-nuestra-musica-tambien-es-resistencia-a-lo-que-estamos-viviendo",
+   "excerpt": "La entrada Joselo Osses: “Creo que nuestra música también es resistencia a lo que estamos viviendo” se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/JOSELO.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T16:04-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": true,
+   "article": "a9610b55889c4e9d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/economias-regionales-los-productores-perdieron-participacion-en-el-precio-final-de-los-alimentos-frente-a-2023",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Economías regionales: los productores perdieron participación en el precio final de los alimentos frente a 2023",
+   "link": "https://www.filo.news/noticia/2026/12/20/economias-regionales-los-productores-perdieron-participacion-en-el-precio-final-de-los-alimentos-frente-a-2023",
+   "excerpt": "Un informe del Centro de Economía Política Argentina (CEPA) reveló que, pese a las mejoras registradas durante 2026, persisten la caída del consumo interno y el avance de las importaciones.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/16123867412102030123740_re.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T15:37-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "55ba560bb6cb7a40"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/franco-lorenzo-y-blusein-lanzaron-bassline-soldiers-en-mama-told-ya",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Franco Lorenzo y Blusein lanzaron “Bassline Soldiers” en Mama Told Ya",
+   "link": "https://www.filo.news/noticia/2026/12/20/franco-lorenzo-y-blusein-lanzaron-bassline-soldiers-en-mama-told-ya",
+   "excerpt": "El track de los productores argentinos integra MTY+X – Le tour du monde en quatre-vingts jours, una compilación del sello francés Mama Told Ya. La canción combina influencias del techno y el UK garage y representa un paso importante en el recorrido de ambos artistas.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/copiade2z7a35184934_re.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T14:38-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "7b6a5a3a7794c208"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/20/neuquen-supero-a-caba-y-lidera-el-ranking-de-pib-per-capita-en-argentina",
    "source": "Filo.News",
