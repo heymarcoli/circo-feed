@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-20T18:58-03:00",
+ "updated": "2026-12-20T21:53-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,34 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/la-despedida-de-carlos-tevez-la-llegada-de-los-invitados-las-figuras-del-futbol-mundial-y-la-emocion-del-apache",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La despedida de Carlos Tevez: la llegada de los invitados, las figuras del fútbol mundial y la emoción del Apache",
+   "link": "https://www.filo.news/noticia/2026/12/20/la-despedida-de-carlos-tevez-la-llegada-de-los-invitados-las-figuras-del-futbol-mundial-y-la-emocion-del-apache",
+   "excerpt": "El exdelantero ya se encuentra en La Bombonera para su partido homenaje. Lionel Messi, Sergio Agüero, Juan Román Riquelme y Gianluigi Buffon son algunas de las figuras presentes.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/capturadepantalla202612202027464103_re.png",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T20:26-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "b3c53e328383b72f"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/20/estados-unidos-avanza-con-una-venta-de-armamento-a-israel-por-casi-ususd7000-millones-y-genera-criticas-democratas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Estados Unidos avanza con una venta de armamento a Israel por casi US$7000 millones y genera críticas demócratas",
+   "link": "https://www.filo.news/noticia/2026/12/20/estados-unidos-avanza-con-una-venta-de-armamento-a-israel-por-casi-ususd7000-millones-y-genera-criticas-democratas",
+   "excerpt": "La administración de Donald Trump notificó al Congreso sobre la operación. Legisladores de la oposición cuestionaron la decisión por las consecuencias humanitarias de la guerra en Gaza.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/20/260406852scaled9692_re.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T19:37-03:00",
+   "first_seen": "2026-12-20",
+   "og_checked": false,
+   "article": "ec2927585dabb227"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/20/paro-de-la-cgt-y-ate-del-lunes-21-de-diciembre-que-servicios-estaran-afectados-y-como-funcionara-el-transporte",
    "source": "Filo.News",
