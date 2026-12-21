@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-21T16:40-03:00",
+ "updated": "2026-12-21T18:19-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,6 +65,62 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/12/21/el-gobierno-dicto-la-conciliacion-obligatoria-en-el-conflicto-entre-ate-y-la-anac",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El Gobierno dictó la conciliación obligatoria en el conflicto entre ATE y la ANAC",
+   "link": "https://www.filo.news/noticia/2026/12/21/el-gobierno-dicto-la-conciliacion-obligatoria-en-el-conflicto-entre-ate-y-la-anac",
+   "excerpt": "La disposición rige por 15 días y exige suspender las medidas de fuerza para garantizar el funcionamiento de los servicios aeronáuticos.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/251127731scaled18814_re.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T17:38-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "d66354e38b32d168"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/la-actividad-economica-cayo-1-8-interanual-en-octubre-segun-el-indec",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La actividad económica cayó 1,8% interanual en octubre, según el INDEC",
+   "link": "https://www.filo.news/noticia/2026/12/21/la-actividad-economica-cayo-1-8-interanual-en-octubre-segun-el-indec",
+   "excerpt": "El indicador registró una caída del 1,8% interanual, mientras que no mostró variaciones respecto de septiembre. Comercio y la industria manufacturera estuvieron entre los sectores de mayor incidencia negativa.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/empleo3091_re.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T17:08-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "78ba0b2e2831a2d7"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/la-emocion-de-xuxa-junto-a-su-hija-sasha-embarazada-de-su-primer-nieto-en-su-despedida-en-el-maracana",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La emoción de Xuxa junto a su hija Sasha embarazada  de su primer nieto en su despedida en el Maracaná",
+   "link": "https://www.filo.news/noticia/2026/12/21/la-emocion-de-xuxa-junto-a-su-hija-sasha-embarazada-de-su-primer-nieto-en-su-despedida-en-el-maracana",
+   "excerpt": "La presentadora infantil no pudo contener la emoción durante el cierre de El Último Vuelo de la Nave en Brasil, al presentar a su hija, embarazada de su primer nieto.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/1797872934400hs0vi75651_re.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T16:58-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "d44a6025931c6523"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/cayo-una-red-internacional-que-enviaba-argentinos-en-situacion-vulnerable-al-ejercito-ruso",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Cayó una red internacional que enviaba argentinos en situación vulnerable al ejército ruso",
+   "link": "https://www.filo.news/noticia/2026/12/21/cayo-una-red-internacional-que-enviaba-argentinos-en-situacion-vulnerable-al-ejercito-ruso",
+   "excerpt": "La fiscalía imputó a los acusados por captación, traslado y engaño, y habilitó la Línea 145 para recibir datos anónimos sobre maniobras similares.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/filo1471582_re.png",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T16:37-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "7e32f90f12e90540"
+  },
+  {
    "id": "https://www.filo.news/noticia/2026/12/21/camionero-cerro-el-ano-en-el-microestadio-de-ferro-ante-3-000-personas",
    "source": "Filo.News",
    "category": "Notis",
@@ -91,6 +147,20 @@ window.CIRCO = {
    "first_seen": "2026-12-21",
    "og_checked": false,
    "article": "496e22904fb28b9c"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/caputo-recibio-a-la-uia-impuestos-actividad-y-controles-a-shein-y-temu",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Caputo recibió a la UIA: impuestos, actividad y controles a Shein y Temu",
+   "link": "https://www.filo.news/noticia/2026/12/21/caputo-recibio-a-la-uia-impuestos-actividad-y-controles-a-shein-y-temu",
+   "excerpt": "En el Palacio de Hacienda, los industriales entregaron un plan fiscal a seis años y reclamaron mayor fiscalización aduanera sobre las plataformas.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/filo1466073_re.png",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T15:50-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "615050f813fc0a5c"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/21/el-mundo-es-nuestro-tendra-su-estreno-mundial-en-rotterdam",
@@ -133,6 +203,20 @@ window.CIRCO = {
    "first_seen": "2026-12-21",
    "og_checked": false,
    "article": "0bcad65e6f16603a"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/belgrano-cargas-que-firmas-quedaron-habilitadas-para-pelear-la-privatizacion",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Belgrano Cargas: qué firmas quedaron habilitadas para pelear la privatización",
+   "link": "https://www.filo.news/noticia/2026/12/21/belgrano-cargas-que-firmas-quedaron-habilitadas-para-pelear-la-privatizacion",
+   "excerpt": "Desde grupos locales de construcción hasta empresas vinculadas a José Luis Manzano, Daniel Vila y Sebastián Cantero presentaron ofertas.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/filo1458341_re.png",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T15:03-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "4171631a4238415c"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/21/victoria-tolosa-paz-confirmo-que-sera-candidata-a-gobernadora-por-la-provincia-de-buenos-aires",
