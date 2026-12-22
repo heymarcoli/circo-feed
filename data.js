@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-21T18:19-03:00",
+ "updated": "2026-12-21T23:55-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -32,11 +32,6 @@ window.CIRCO = {
    "feed": "https://bencorde.com/feed.xml"
   },
   {
-   "name": "The Inspiration",
-   "category": "Publi",
-   "feed": "https://theinspiration.com/feed/"
-  },
-  {
    "name": "Muse by Clio",
    "category": "Publi",
    "feed": "https://musebyclios.com/feed/"
@@ -62,8 +57,125 @@ window.CIRCO = {
    "feed": "https://www.ciperchile.cl/feed/"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "url": "https://theinspiration.com/",
+   "error": "HTTP Error 403: Forbidden"
+  }
+ ],
  "items": [
+  {
+   "id": "https://www.ciperchile.cl/?p=203261",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "CDE pide medidas cautelares contra Anglo American por contaminación del Mapocho; Quiroz defiende «bencinazo» e insiste en que la economía crecerá 3,3% en 2027, y gobierno presenta proyecto de bono por hijo",
+   "link": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/?utm_source=rss&utm_medium=rss&utm_campaign=cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de",
+   "excerpt": "La entrada CDE pide medidas cautelares contra Anglo American por contaminación del Mapocho; Quiroz defiende «bencinazo» e insiste en que la economía crecerá 3,3% en 2027, y gobierno presenta proyecto de bono por hijo se publicó primero en CIPER Chile .",
+   "image": "",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T20:11-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": true,
+   "article": "4ea8ac9fafd40243"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1060680",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T20:05-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": true,
+   "article": "1c8b0dace1736f3d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/juicio-abreviado-para-el-quinto-implicado-en-el-homicidio-de-uma-aguilera",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Juicio abreviado para el quinto implicado en el homicidio de Uma Aguilera",
+   "link": "https://www.filo.news/noticia/2026/12/21/juicio-abreviado-para-el-quinto-implicado-en-el-homicidio-de-uma-aguilera",
+   "excerpt": "Tres de los atacantes ya recibieron prisión perpetua y otro menor de edad al momento del hecho fue sentenciado a 12 años.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/filo1504534_re.png",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T18:55-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "94bacc5688d23c2d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/alejandro-bercovich-apunto-contra-javier-milei-tras-el-levantamiento-de-su-ciclo-radial",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Alejandro Bercovich apuntó contra Javier Milei tras el levantamiento de su ciclo radial",
+   "link": "https://www.filo.news/noticia/2026/12/21/alejandro-bercovich-apunto-contra-javier-milei-tras-el-levantamiento-de-su-ciclo-radial",
+   "excerpt": "El periodista hizo un descargo, tras enterarse que el programa \"Pasaron Cosas\" no continuará y apuntó contra Milei, Majul y el dueño de la emisora, Gabriel Hochbaum.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/berco7489_re.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T18:48-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "b0cb876532f2c59d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/carlos-tevez-publico-un-sentido-mensaje-tras-su-partido-despedida-vivi-una-noche-inolvidable",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Carlos Tevez publicó un sentido mensaje tras su partido despedida: \"Viví una noche inolvidable\"",
+   "link": "https://www.filo.news/noticia/2026/12/21/carlos-tevez-publico-un-sentido-mensaje-tras-su-partido-despedida-vivi-una-noche-inolvidable",
+   "excerpt": "El \"Apache\" compartió una publicación en sus redes sociales para referirse al homenaje que tuvo el domingo en la Bombonera.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/tevezfoto4560_re.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T18:47-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "a376e075a3e6c46c"
+  },
+  {
+   "id": "https://bencorde.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-agentes/",
+   "source": "Benjamín Cordero",
+   "category": "Tech + la IA",
+   "title": "Claude Opus 5.6 le ganó 8 de 8 a Astra. Qué usaría para armar un agente?",
+   "link": "https://bencorde.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-agentes/",
+   "excerpt": "Opus le ganó a Astra en las ocho pruebas donde los compararon. Para elegir qué agente dejaría a cargo de las ventas, partiría por la que ganó Gemini.",
+   "image": "https://bencorde.com/blog/claude-opus-5-6-vs-gpt-6-3-astra-agentes/imagenes/portada.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T18:42-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": true,
+   "article": "af1e8122fa4b7cb9"
+  },
+  {
+   "id": "yt:video:JUw0z5xuh14",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+   "link": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+   "excerpt": "Get your Smart CRM at https://clickhubspot.com/35f105 I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub. She walks me through a repo page piece by piece, then shows how to hand a repo to…",
+   "image": "https://i3.ytimg.com/vi/JUw0z5xuh14/hqdefault.jpg",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T18:21-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": ""
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/la-cgt-advirtio-que-continuara-con-el-plan-de-lucha-tras-el-paro-de-cuatro-horas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La CGT advirtió que continuará con el plan de lucha tras el paro de cuatro horas",
+   "link": "https://www.filo.news/noticia/2026/12/21/la-cgt-advirtio-que-continuara-con-el-plan-de-lucha-tras-el-paro-de-cuatro-horas",
+   "excerpt": "Los dirigentes cuestionaron la falta de diálogo de la gestión de Javier Milei y señalaron que \"no hay trabajo\" y \"la plata no alcanza\".",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/filo1491976_re.png",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T18:08-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "d4b27e7dac433afb"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/21/el-gobierno-dicto-la-conciliacion-obligatoria-en-el-conflicto-entre-ate-y-la-anac",
    "source": "Filo.News",
@@ -77,6 +189,20 @@ window.CIRCO = {
    "first_seen": "2026-12-21",
    "og_checked": false,
    "article": "d66354e38b32d168"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/21/caso-usdlibra-reclaman-que-la-corte-suprema-revise-la-exclusion-de-dos-inversores",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Caso $LIBRA: reclaman que la Corte Suprema revise la exclusión de dos inversores",
+   "link": "https://www.filo.news/noticia/2026/12/21/caso-usdlibra-reclaman-que-la-corte-suprema-revise-la-exclusion-de-dos-inversores",
+   "excerpt": "Los ciudadanos bielorrusos buscaban ser admitidos como querellantes para apelar el sobreseimiento dictado en primera instancia.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/21/filo1484099_re.png",
+   "day": "2026-12-21",
+   "ts": "2026-12-21T17:22-03:00",
+   "first_seen": "2026-12-21",
+   "og_checked": false,
+   "article": "e56fa4d2918639b4"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/21/la-actividad-economica-cayo-1-8-interanual-en-octubre-segun-el-indec",
