@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-22T14:24-03:00",
+ "updated": "2026-12-22T16:41-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -32,6 +32,11 @@ window.CIRCO = {
    "feed": "https://bencorde.com/feed.xml"
   },
   {
+   "name": "The Inspiration",
+   "category": "Publi",
+   "feed": "https://theinspiration.com/feed/"
+  },
+  {
    "name": "Muse by Clio",
    "category": "Publi",
    "feed": "https://musebyclios.com/feed/"
@@ -57,13 +62,78 @@ window.CIRCO = {
    "feed": "https://www.ciperchile.cl/feed/"
   }
  ],
- "errors": [
-  {
-   "url": "https://theinspiration.com/",
-   "error": "HTTP Error 403: Forbidden"
-  }
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "yt:video:grV8pLFMx3g",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "Open Sourcing is great way to grow your app",
+   "link": "https://www.youtube.com/shorts/grV8pLFMx3g",
+   "excerpt": "I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub. She walks me through a repo page piece by piece, then shows how to hand a repo to Claude, check it for quality and safety, and publish one…",
+   "image": "https://i4.ytimg.com/vi/grV8pLFMx3g/hqdefault.jpg",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T15:56-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "5478b95fa45fdeb0"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/22/tini-revelo-como-planeo-su-boda-con-rodrigo-de-paul-y-en-que-peliculas-se-inspiraron",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Tini reveló cómo planeó su boda con Rodrigo De Paul y en qué películas se inspiraron",
+   "link": "https://www.filo.news/noticia/2026/12/22/tini-revelo-como-planeo-su-boda-con-rodrigo-de-paul-y-en-que-peliculas-se-inspiraron",
+   "excerpt": "Luego de un hermetismo total sobre el casamiento entre la cantante y el deportista se conocieron los detalles de una de las bodas del año.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/22/tini7531_re.png",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T15:48-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "2f601f553cad52ea"
+  },
+  {
+   "id": "https://theinspiration.com/?p=92161",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "TECHO – UNEQUAL RAIN By PAPER",
+   "link": "https://theinspiration.com/2026/12/techo-unequal-rain-by-paper/",
+   "excerpt": "While some see rain as just another change in the weather, for thousands of families in Ecuador living in vulnerable homes, it can mean flooded floors, damaged belongings and losing the little they have. During the El Niño season, TECHO turned this inequality into an outdoor…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/92162-58427386.jpg",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T15:41-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "672e80f5fe9972e2"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/22/la-camara-de-diputados-aprobo-el-presupuesto-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La Cámara de Diputados aprobó el Presupuesto 2027 y el Súper RIGI",
+   "link": "https://www.filo.news/noticia/2026/12/22/la-camara-de-diputados-aprobo-el-presupuesto-2027",
+   "excerpt": "Ambas se convirtieron en leyes tras los cambios del Senado. El texto incluye modificaciones en las partidas destinadas a las universidades.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/22/17441403612504081237175_re.jpg",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T15:12-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "0e6557db1c9d72e8"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/22/la-corte-suprema-impidio-que-gildo-insfran-se-postule-para-un-noveno-mandato-en-formosa",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La Corte Suprema impidió que Gildo Insfrán se postule para un noveno mandato en Formosa",
+   "link": "https://www.filo.news/noticia/2026/12/22/la-corte-suprema-impidio-que-gildo-insfran-se-postule-para-un-noveno-mandato-en-formosa",
+   "excerpt": "La decisión del máximo tribunal también alcanza al vicegobernador Eber Solís y cuestiona la reforma constitucional provincial de 2025, que había establecido un mecanismo para habilitar nuevas reelecciones.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/22/720305220_re.jpg",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T14:41-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "905e5791d4045fc4"
+  },
   {
    "id": "https://www.applesfera.com/curiosidades/steve-jobs-dejo-a-wozniak-navidad-gracias-a-esta-decision-ganaron-40-millones-simple-accesorio",
    "source": "Applesfera",
@@ -105,6 +175,20 @@ window.CIRCO = {
    "first_seen": "2026-12-22",
    "og_checked": false,
    "article": "26ba5d259fc12bf6"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/22/la-cgt-reclama-dialogo-a-la-casa-rosada-no-nos-vamos-a-quedar-con-los-brazos-cruzados",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La CGT reclama diálogo a la Casa Rosada: \"No nos vamos a quedar con los brazos cruzados\"",
+   "link": "https://www.filo.news/noticia/2026/12/22/la-cgt-reclama-dialogo-a-la-casa-rosada-no-nos-vamos-a-quedar-con-los-brazos-cruzados",
+   "excerpt": "Tras el paro de cuatro horas, uno de los cosecretarios generales reclamó una mesa de diálogo y criticó el impacto del rumbo económico.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/22/filo1513833_re.png",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T12:53-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "d798dd0fd0d03403"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/22/condenaron-a-los-seis-acusados-por-la-muerte-de-diego-maradona",
@@ -161,6 +245,20 @@ window.CIRCO = {
    "first_seen": "2026-12-22",
    "og_checked": false,
    "article": "db60fa0644e8d2e7"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/22/sesion-en-diputados-el-oficialismo-apuesta-a-convertir-en-ley-el-presupuesto-y-el-super-rigi",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Sesión en Diputados: el oficialismo apuesta a convertir en Ley el Presupuesto y el Súper RIGI",
+   "link": "https://www.filo.news/noticia/2026/12/22/sesion-en-diputados-el-oficialismo-apuesta-a-convertir-en-ley-el-presupuesto-y-el-super-rigi",
+   "excerpt": "La Libertad Avanza espera la sanción definitiva de estas iniciativas para cerrar un año fructífero a nivel legislativo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/22/noname3741_re.png",
+   "day": "2026-12-22",
+   "ts": "2026-12-22T11:22-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "400963a5d34a6956"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/22/diputados",
@@ -614,7 +712,7 @@ window.CIRCO = {
    "id": "yt:video:JUw0z5xuh14",
    "source": "Greg Isenberg",
    "category": "Tech + la IA",
-   "title": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+   "title": "how to use github with AI agents",
    "link": "https://www.youtube.com/watch?v=JUw0z5xuh14",
    "excerpt": "Get your Smart CRM at https://clickhubspot.com/35f105 I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub. She walks me through a repo page piece by piece, then shows how to hand a repo to…",
    "image": "https://i3.ytimg.com/vi/JUw0z5xuh14/hqdefault.jpg",
@@ -10859,6 +10957,20 @@ window.CIRCO = {
    "article": "e933a672adc7e83f"
   },
   {
+   "id": "https://theinspiration.com/?p=92000",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Hearst Italia — About: By Kuchar Swara",
+   "link": "https://theinspiration.com/2026/12/hearst-italia-about-by-kuchar-swara/",
+   "excerpt": "About: is a new magazine for architects, created from scratch for Hearst Italia. Drawings, diagrams and data carry the stories, set with bold opening typography. The Pantone spot-colour cover makes each issue look like an architect's dossier worth keeping. The post Hearst Italia…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/92001-6ddb6902.jpg",
+   "day": "2026-12-06",
+   "ts": "2026-12-06T06:08-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": false,
+   "article": "c3c3a5b7bab27980"
+  },
+  {
    "id": "https://theinspiration.com/?p=65788",
    "source": "The Inspiration",
    "category": "Publi",
@@ -14847,6 +14959,20 @@ window.CIRCO = {
    "first_seen": "2026-11-30",
    "og_checked": false,
    "article": "607758c10dfef93b"
+  },
+  {
+   "id": "https://revistalibero.com/blogs/contenidos/rocio-saiz-veremos-a-jenni-hermoso-en-la-fulanita-de-tal",
+   "source": "Revista Líbero",
+   "category": "La pelotita",
+   "title": "Rocío Saiz: «Veremos a Jenni Hermoso en la Liga Fulanita de tal»",
+   "link": "https://revistalibero.com/blogs/contenidos/rocio-saiz-veremos-a-jenni-hermoso-en-la-fulanita-de-tal",
+   "excerpt": "Su padre jugó en el Real Madrid y ella en el Atleti. Las lesiones apartaron a ambos de sus sueños pero la artista madrileña encontró la felicidad y la fertilidad creativa en una exitosa liga de barrio. Más",
+   "image": "http://revistalibero.com/cdn/shop/articles/Captura_de_pantalla_2026-12-22_a_las_19.02.32_1024x1024.jpg?v=1797962742",
+   "day": "2026-11-30",
+   "ts": "2026-11-30T15:30-03:00",
+   "first_seen": "2026-12-22",
+   "og_checked": true,
+   "article": "6d7006fcbc200fe2"
   },
   {
    "id": "https://www.filo.news/noticia/2026/11/30/capital-humano-intimo-a-pba-por-un-presunto-caso-de-adoctrinamiento-en-una-escuela-de-zarate",
