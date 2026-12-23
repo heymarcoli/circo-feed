@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-23T14:01-03:00",
+ "updated": "2026-12-23T16:22-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,6 +65,76 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/12/23/el-gobierno-confirmo-un-bono-de-hasta-usd70-000-para-jubilados-y-pensionados-en-enero-de-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El Gobierno confirmó un bono de hasta $70.000 para jubilados y pensionados",
+   "link": "https://www.filo.news/noticia/2026/12/23/el-gobierno-confirmo-un-bono-de-hasta-usd70-000-para-jubilados-y-pensionados-en-enero-de-2027",
+   "excerpt": "El refuerzo se liquidará junto con los haberes de enero de 2027: quiénes recibirán el monto completo y quiénes accederán a una suma proporcional.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/capturadepantalla20261223alas3.56.33p.m.1859_re.png",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T15:51-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "4a4d75080c6c0bbb"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/23/caso-andis-diego-spagnuolo-debera-volver-a-declarar-ante-el-juez-ariel-lijo",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Caso ANDIS: Diego Spagnuolo deberá volver a declarar ante el juez Ariel Lijo",
+   "link": "https://www.filo.news/noticia/2026/12/23/caso-andis-diego-spagnuolo-debera-volver-a-declarar-ante-el-juez-ariel-lijo",
+   "excerpt": "El ex funcionario es investigado como presunto jefe de una asociación ilícita y por haber recibido posibles sobornos en efectivo, muebles y un viaje.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/filo1649980_re.png",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T15:17-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "3dd92dcdb21194e0"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/23/baby-etchecopar-se-despidio-de-su-ciclo-televisivo-no-me-quiero-divorciar-del-publico-pero-si-del-programa",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Baby Etchecopar se despidió de su ciclo televisivo: \"No me quiero divorciar del público pero sí del programa\"",
+   "link": "https://www.filo.news/noticia/2026/12/23/baby-etchecopar-se-despidio-de-su-ciclo-televisivo-no-me-quiero-divorciar-del-publico-pero-si-del-programa",
+   "excerpt": "El conductor realizó su última editorial y contó los motivos personales que lo llevaron a ponerle fin al programa.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/2175374452_re.jpg",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T14:41-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "798a382891641a05"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/23/operativo-contra-los-monos-secuestran-armas-droga-y-mas-de-usd24-millones",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Operativo contra Los Monos: secuestran armas, droga y más de $24 millones",
+   "link": "https://www.filo.news/noticia/2026/12/23/operativo-contra-los-monos-secuestran-armas-droga-y-mas-de-usd24-millones",
+   "excerpt": "Las medidas judiciales se ejecutaron en distintos sectores de Las Flores y La Granada para esclarecer hechos de violencia vinculados a la organización.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/filo1635909_re.png",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T14:30-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "62ffb45514d1e45a"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/23/jorge-macri-anuncio-que-desarticularon-un-grupo-anarcoterrorista-vinculado-a-los-paquetes-explosivos",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Jorge Macri anunció que desarticularon un grupo anarcoterrorista vinculado a los paquetes explosivos",
+   "link": "https://www.filo.news/noticia/2026/12/23/jorge-macri-anuncio-que-desarticularon-un-grupo-anarcoterrorista-vinculado-a-los-paquetes-explosivos",
+   "excerpt": "Según precisó, los integrantes de esa organización habrían estado vinculados con ambos envíos: uno enviado al presidente de YPF, Horacio Marín, y otro al director de la Administración de Parques Nacionales, Sergio Martín Álvarez.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/capturadepantalla20261223alas2.33.21p.m.8235_re.png",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T14:22-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "9e59c5a16ade37c4"
+  },
+  {
    "id": "https://www.theverge.com/?p=1061905",
    "source": "The Verge · IA",
    "category": "Tech + la IA",
@@ -77,6 +147,20 @@ window.CIRCO = {
    "first_seen": "2026-12-23",
    "og_checked": true,
    "article": "f9ee5e0fe30ae4b4"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/23/racing-tiene-nuevo-dt-firmo-guillermo-barros-schelotto-hasta-fines-de-2028",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Racing tiene nuevo DT: Guillermo Barros Schelotto firmó hasta fines de 2028",
+   "link": "https://www.filo.news/noticia/2026/12/23/racing-tiene-nuevo-dt-firmo-guillermo-barros-schelotto-hasta-fines-de-2028",
+   "excerpt": "La dirigencia encabezada por Diego Milito ya trabaja en los refuerzos para el debut de fines de enero en el torneo local.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/filo1624250_re.png",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T13:42-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "68111488261b3087"
   },
   {
    "id": "https://www.applesfera.com/seguridad/diez-contrasenas-usadas-como-te-ayuda-iphone-a-tener-mejor-clave",
@@ -119,6 +203,20 @@ window.CIRCO = {
    "first_seen": "2026-12-23",
    "og_checked": false,
    "article": ""
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/23/accademia-branca-formacion-gratuita-y-oportunidades-para-dar-los-primeros-pasos-en-la-gastronomia",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Accademia Branca: formación gratuita y oportunidades para dar los primeros pasos en la gastronomía",
+   "link": "https://www.filo.news/noticia/2026/12/23/accademia-branca-formacion-gratuita-y-oportunidades-para-dar-los-primeros-pasos-en-la-gastronomia",
+   "excerpt": "A partir de una articulación impulsada por Accademia Branca, el programa online, libre y gratuito de Fratelli Branca, tres jóvenes del Barrio Padre Mugica se incorporaron a Maldini DOT. Sus historias muestran cómo la formación y el acompañamiento pueden conectarse con…",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/23/filo1584020_re.png",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T12:56-03:00",
+   "first_seen": "2026-12-23",
+   "og_checked": false,
+   "article": "649a47f639729ea7"
   },
   {
    "id": "https://www.theverge.com/?p=1061968",
@@ -224,7 +322,7 @@ window.CIRCO = {
    "category": "Publi",
    "title": "Race to Identify the Visual Puns Hyping Peugeot’s E-208 GTi",
    "link": "https://musebyclios.com/advertising/race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti/?utm_source=rss&utm_medium=rss&utm_campaign=race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti",
-   "excerpt": "Drivers, start your engines! But don’t floor it. You’re just tooling through town. Motorsport cues are everywhere as BETC introduces the Peugeot E-208 GTi. Thankfully, our hero obeys the laws of the road. “For the return of the GTi legend, we wanted to speak directly to those…",
+   "excerpt": "Drivers, start your engines! But don’t floor it. You’re just tooling through town. Motorsport cues are everywhere—including streets, storefronts, markets and balconies—as BETC introduces the Peugeot E-208 GTi. Thankfully, our hero obeys the laws of the road. “For the return of…",
    "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/22094459/p3.jpg",
    "day": "2026-12-23",
    "ts": "2026-12-23T11:30-03:00",
@@ -376,7 +474,7 @@ window.CIRCO = {
    "id": "https://www.applesfera.com/seleccion/banda-sonora-gta-vi-baja-precio-apple-music-asi-deluxe-edition-dos-discos-que-incluyen-60-canciones",
    "source": "Applesfera",
    "category": "Mundo Apple",
-   "title": "La banda sonora de 'GTA VI' baja de precio en Apple Music: así es la Deluxe Edition con dos discos que incluyen más de 60 canciones",
+   "title": "Apple tiene de oferta la banda sonora de ‘GTA VI’ en una Deluxe Edition con artistas de la talla de Lana del Rey o Justice",
    "link": "https://www.applesfera.com/seleccion/banda-sonora-gta-vi-baja-precio-apple-music-asi-deluxe-edition-dos-discos-que-incluyen-60-canciones",
    "excerpt": "Si no hemos vivido en una cueva durante estas últimas semanas, puede que hayamos escuchado hablar de ' GTA VI '. El videojuego de Rockstar era de los más esperados, y para buena muestra de ello la desorbitada cifra de ventas tras su lanzamiento . Al tratarse de un videojuego tan…",
    "image": "https://i.blogs.es/022284/grand-theft-auto-edicion-deluxe/1024_2000.jpeg",
