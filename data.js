@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-24T14:03-03:00",
+ "updated": "2026-12-24T16:16-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,6 +65,90 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/12/24/palermo-una-pileta-de-fibra-de-vidrio-cayo-desde-un-quinto-piso",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Palermo: una pileta de fibra de vidrio cayó desde un quinto piso",
+   "link": "https://www.filo.news/noticia/2026/12/24/palermo-una-pileta-de-fibra-de-vidrio-cayo-desde-un-quinto-piso",
+   "excerpt": "El accidente ocurrió en la esquina de Dorrego y Costa Rica, cuando intentaban subir el objeto a una obra en construcción. El SAME asistió al peatón, de aproximadamente 60 años.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/haue6nuwgaadjed4899_re.jpeg",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T15:22-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "a90d37f9ff586d30"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/24/gustavo-alvarez-fue-presentado-como-nuevo-tecnico-de-independiente",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Gustavo Álvarez fue presentado como nuevo técnico de Independiente",
+   "link": "https://www.filo.news/noticia/2026/12/24/gustavo-alvarez-fue-presentado-como-nuevo-tecnico-de-independiente",
+   "excerpt": "El entrenador de 54 años firmó este jueves su contrato con la institución hasta diciembre de 2027.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/hat5qlawwaaawx11907_re.jpg",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T15:18-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "63378169ce352f69"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/24/agenda-filo-los-espectaculos-que-no-te-podes-perder",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Agenda Filo: los espectáculos que no te podes perder",
+   "link": "https://www.filo.news/noticia/2026/12/24/agenda-filo-los-espectaculos-que-no-te-podes-perder",
+   "excerpt": "Te dejamos las mejores opciones para que elijas cuál de todas es la que más se adecua a tus gustos y bolsillo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/collage13177_re.png",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T15:17-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "a64575964b576ee3"
+  },
+  {
+   "id": "https://www.ciperchile.cl/?p=203373",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Medio ambiente: la contradicción vital del gobierno",
+   "link": "https://www.ciperchile.cl/2026/12/24/medio-ambiente-la-contradiccion-vital-del-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=medio-ambiente-la-contradiccion-vital-del-gobierno",
+   "excerpt": "La entrada Medio ambiente: la contradicción vital del gobierno se publicó primero en CIPER Chile .",
+   "image": "",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T14:18-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": true,
+   "article": ""
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/24/el-banco-central-decreto-asueto-para-el-jueves-31-y-no-abriran-los-bancos",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El Banco Central decretó asueto para el jueves 31 y no abrirán los bancos",
+   "link": "https://www.filo.news/noticia/2026/12/24/el-banco-central-decreto-asueto-para-el-jueves-31-y-no-abriran-los-bancos",
+   "excerpt": "El gremio había pedido liberar también la víspera de Navidad, pero el organismo solo accedió a la jornada de cierre del año.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/filo1107362_re.png",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T14:12-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "92380cf79512e747"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/24/angel-de-brito-comunico-el-fin-de-una-era-me-voy-de-lam-y-de-mandarina",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Ángel de Brito comunicó el fin de una era: \"Me voy de LAM y de Mandarina\"",
+   "link": "https://www.filo.news/noticia/2026/12/24/angel-de-brito-comunico-el-fin-de-una-era-me-voy-de-lam-y-de-mandarina",
+   "excerpt": "Tras meses de incertidumbre por la venta de la productora, el conductor comunicó que deja LAM, después de 13 años.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/debrito8196_re.jpg",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T14:09-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "a9244ae55e8ff220"
+  },
+  {
    "id": "https://www.applesfera.com/curiosidades/uno-mejores-anuncios-historia-se-emitio-cadena-local-nadie-viera-a-directivos-apple-no-les-gustaba-agencia-se-jugo-nochevieja-1",
    "source": "Applesfera",
    "category": "Mundo Apple",
@@ -93,6 +177,34 @@ window.CIRCO = {
    "article": "1dbb971c3ae468e3"
   },
   {
+   "id": "https://www.filo.news/noticia/2026/12/24/caba-una-jueza-ordeno-devolver-mercaderia-incautada-a-vendedores-ambulantes",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "CABA: una jueza ordenó devolver mercadería incautada a vendedores ambulantes",
+   "link": "https://www.filo.news/noticia/2026/12/24/caba-una-jueza-ordeno-devolver-mercaderia-incautada-a-vendedores-ambulantes",
+   "excerpt": "El juzgado emitió más de 170 resoluciones en septiembre y ahora difunde la lista de afectados para que recuperen sus elementos de trabajo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/filo192358_re.png",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T13:30-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "5e4dc5374f194759"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062692",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows,…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T13:13-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": true,
+   "article": "53de74327c01bbb7"
+  },
+  {
    "id": "https://www.filo.news/noticia/2026/12/24/repercusiones-de-la-entrevista-de-milei-con-rosemblat-el-descargo-del-conductor-navidad-con-calor-y-posibles-tormentas-y-mas",
    "source": "Filo.News",
    "category": "Notis",
@@ -105,6 +217,20 @@ window.CIRCO = {
    "first_seen": "2026-12-24",
    "og_checked": false,
    "article": "b5b6260c746b8e03"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/24/la-intimidad-de-la-clasificacion-de-la-seleccion-argentina-al-mundial-de-basquet-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La intimidad de la clasificación de la Selección Argentina al Mundial de básquet 2027",
+   "link": "https://www.filo.news/noticia/2026/12/24/la-intimidad-de-la-clasificacion-de-la-seleccion-argentina-al-mundial-de-basquet-2027",
+   "excerpt": "El CAB estrenó un documental que muestra el detrás de escena del equipo y el cuerpo técnico en busca del boleto a la Copa del Mundo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/24/seleccinargentinadebsquetpabloprigioni2749_re.jpg",
+   "day": "2026-12-24",
+   "ts": "2026-12-24T13:00-03:00",
+   "first_seen": "2026-12-24",
+   "og_checked": false,
+   "article": "dfebc45d9802a5a5"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/24/canasta-navidena-2026-aumento-un-25-y-quedo-debajo-de-la-inflacion",
@@ -432,7 +558,7 @@ window.CIRCO = {
    "id": "yt:video:UWYktifEeEc",
    "source": "Greg Isenberg",
    "category": "Tech + la IA",
-   "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+   "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
    "link": "https://www.youtube.com/watch?v=UWYktifEeEc",
    "excerpt": "Gemini Neon is LIVE, bringing frontier-level intelligence with fast end-to-end task completion, try it for yourself: https://startup-ideas-pod.link/gemini-4-neon In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves…",
    "image": "https://i2.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg",
