@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-24T22:56-03:00",
+ "updated": "2026-12-25T14:04-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -32,6 +32,11 @@ window.CIRCO = {
    "feed": "https://bencorde.com/feed.xml"
   },
   {
+   "name": "The Inspiration",
+   "category": "Publi",
+   "feed": "https://theinspiration.com/feed/"
+  },
+  {
    "name": "Muse by Clio",
    "category": "Publi",
    "feed": "https://musebyclios.com/feed/"
@@ -57,13 +62,134 @@ window.CIRCO = {
    "feed": "https://www.ciperchile.cl/feed/"
   }
  ],
- "errors": [
-  {
-   "url": "https://theinspiration.com/",
-   "error": "HTTP Error 403: Forbidden"
-  }
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/25/leandro-paredes-el-unico-jugador-del-futbol-sudamericano-entre-los-100-mejores-del-mundo-segun-the-guardian",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Leandro Paredes, el único jugador del fútbol sudamericano entre los 100 mejores del mundo según The Guardian",
+   "link": "https://www.filo.news/noticia/2026/12/25/leandro-paredes-el-unico-jugador-del-futbol-sudamericano-entre-los-100-mejores-del-mundo-segun-the-guardian",
+   "excerpt": "El mediocampista de Boca ocupó el puesto 74 del ranking elaborado por el medio británico. Lionel Messi fue el argentino mejor ubicado, mientras que Harry Kane encabezó la clasificación.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/25/2610104428719_re.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T14:02-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "c53b249e56c13f05"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/25/donald-trump-convoco-a-una-reunion-del-escudo-de-las-americas-que-presidentes-asistiran-y-quienes-se-ausentaran",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Donald Trump convocó a una reunión del Escudo de las Américas: qué presidentes asistirán y quiénes se ausentarán",
+   "link": "https://www.filo.news/noticia/2026/12/25/donald-trump-convoco-a-una-reunion-del-escudo-de-las-americas-que-presidentes-asistiran-y-quienes-se-ausentaran",
+   "excerpt": "El encuentro tendrá lugar el 29 de diciembre en Florida y estará centrado en la cooperación en materia de seguridad. La participación de Javier Milei todavía no fue confirmada.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/25/20261225t025408z98567756rc2mepazd5x4rtrmadp3usatrump8677_re.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T13:10-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "aa61aa85b8cbbef6"
+  },
+  {
+   "id": "https://www.applesfera.com/iphone/estrenando-iphone-12-trucos-ajustes-para-exprimirlo-al-maximo-eres-nuevo-ios-27",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "¿Estrenando iPhone? 12 trucos y ajustes para exprimirlo al máximo si eres nuevo en iOS 27",
+   "link": "https://www.applesfera.com/iphone/estrenando-iphone-12-trucos-ajustes-para-exprimirlo-al-maximo-eres-nuevo-ios-27",
+   "excerpt": "Si hoy, 25 de diciembre, has amanecido con un iPhone nuevo entre manos significa dos cosas: que te has portado muy bien y que Papá Noel lo sabe. Si encima es el primer iPhone que usas, tienes ante ti todo un mundo por conocer. Ya te adelantamos que no es tan distinto a Android…",
+   "image": "https://i.blogs.es/21b52a/iphone-18-pro/1024_2000.jpeg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T13:00-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "d5ad3b86b1c3dd5b"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/25/navidad-solidaria-mas-de-5000-personas-compartieron-la-nochebuena-frente-al-congreso-de-la-nacion",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Navidad Solidaria: más de 5000 personas compartieron la Nochebuena frente al Congreso de la Nación",
+   "link": "https://www.filo.news/noticia/2026/12/25/navidad-solidaria-mas-de-5000-personas-compartieron-la-nochebuena-frente-al-congreso-de-la-nacion",
+   "excerpt": "La iniciativa del Movimiento de Trabajadores Excluidos (MTE) celebró su décima edición con una cena comunitaria, espectáculos en vivo y la participación de más de 1500 voluntarios.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/25/hawn2fxw8aamfez8664_re.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T12:57-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "0b819fa041927b03"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/25/el-gobierno-giro-usd19-500-millones-a-cinco-provincias-afectadas-por-las-inundaciones-como-se-distribuyeron-los-fondos",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El Gobierno giró $19.500 millones a cinco provincias afectadas por las inundaciones: cómo se distribuyeron los fondos",
+   "link": "https://www.filo.news/noticia/2026/12/25/el-gobierno-giro-usd19-500-millones-a-cinco-provincias-afectadas-por-las-inundaciones-como-se-distribuyeron-los-fondos",
+   "excerpt": "Los recursos fueron enviados a través de Aportes del Tesoro Nacional (ATN). Formosa recibió fondos por primera vez desde el inicio de la gestión de Javier Milei.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/25/720363989_re.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T11:02-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "ddac12e5f2f2d97f"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057707",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T10:19-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": true,
+   "article": "3282190438484035"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/25/suspendieron-el-servicio-del-tren-sarmiento-en-navidad-tras-la-muerte-de-un-trabajador-ferroviario",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El tren Sarmiento reanudó su servicio con demoras y cancelaciones tras la muerte de un trabajador",
+   "link": "https://www.filo.news/noticia/2026/12/25/suspendieron-el-servicio-del-tren-sarmiento-en-navidad-tras-la-muerte-de-un-trabajador-ferroviario",
+   "excerpt": "La interrupción afecta al ramal Once-Moreno durante el feriado del 25 de diciembre. Fuentes gremiales anticiparon que la circulación podría retomarse durante la mañana.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/25/260518814scaled9493_re.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T10:15-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "58d1b7bbc078b037"
+  },
+  {
+   "id": "https://www.applesfera.com/seleccion/no-barata-esta-powerbank-disipacion-termica-liquida-ideal-para-iphone-delgada-funciona-cable-carga-inalambrica",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "No es barata, pero esta powerbank con disipación térmica líquida es ideal para iPhone: es delgada y funciona con cable y carga inalámbrica",
+   "link": "https://www.applesfera.com/seleccion/no-barata-esta-powerbank-disipacion-termica-liquida-ideal-para-iphone-delgada-funciona-cable-carga-inalambrica",
+   "excerpt": "Apple es una marca tan relevante que muchos fabricantes comercializan sus productos pensando en el diseño de los dispositivos de los de Cupertino. Un buen ejemplo lo tenemos en la Ugreen MagFlow Pro , una powerbank que encaja a la perfección con los iPhone . Ugreen MagFlow Pro…",
+   "image": "https://i.blogs.es/829411/ugreen-magflow-pro/1024_2000.jpeg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T08:30-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "55380a5a9f8e4f6b"
+  },
+  {
+   "id": "https://www.applesfera.com/tutoriales/te-han-regalado-unos-airpods-esto-primero-que-tocaria-nada-sacarlos-caja",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "¿Te han regalado unos AirPods? Esto es lo primero que tocaría nada más sacarlos de la caja",
+   "link": "https://www.applesfera.com/tutoriales/te-han-regalado-unos-airpods-esto-primero-que-tocaria-nada-sacarlos-caja",
+   "excerpt": "Si te han regalado unos AirPods estas Navidades, felicidades. Seguramente sean unos AirPods 5 o unos AirPods Pro 3 . Son una maravilla y, al ser un producto de Apple, funcionan nada más sacarlos de la caja . Aun así, quiero enseñarte cómo aprovecharlos mucho más que simplemente…",
+   "image": "https://i.blogs.es/f26c7a/airpods/1024_2000.jpeg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T07:00-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "2b5a988893b42327"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/24/piden-reabrir-la-causa-usdlibra-por-los-dichos-de-javier-milei-sobre-davis-y-novelli",
    "source": "Filo.News",
@@ -1583,7 +1709,7 @@ window.CIRCO = {
    "title": "TECHO – UNEQUAL RAIN By PAPER",
    "link": "https://theinspiration.com/2026/12/techo-unequal-rain-by-paper/",
    "excerpt": "While some see rain as just another change in the weather, for thousands of families in Ecuador living in vulnerable homes, it can mean flooded floors, damaged belongings and losing the little they have. During the El Niño season, TECHO turned this inequality into an outdoor…",
-   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/92162-58427386.jpg",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/95798-fbae1a2f.jpg",
    "day": "2026-12-22",
    "ts": "2026-12-22T15:41-03:00",
    "first_seen": "2026-12-22",
@@ -8470,7 +8596,7 @@ window.CIRCO = {
    "category": "Publi",
    "title": "The Bank Music — The Bank Music By Studio 28K",
    "link": "https://theinspiration.com/2026/12/the-bank-music-the-bank-music-by-studio-28k/",
-   "excerpt": "The post The Bank Music — The Bank Music By Studio 28K appeared first on THEINSPIRATION.COM .",
+   "excerpt": "Please visit: 28k.studio The post The Bank Music — The Bank Music By Studio 28K appeared first on THEINSPIRATION.COM .",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/82495-bacd132e.jpg",
    "day": "2026-12-13",
    "ts": "2026-12-13T05:14-03:00",
@@ -9632,8 +9758,8 @@ window.CIRCO = {
    "category": "Publi",
    "title": "Women For Change — The Unburied Casket By Edelman, Johannesburg",
    "link": "https://theinspiration.com/2026/12/women-for-change-the-unburied-casket-by-edelman-johannesburg/",
-   "excerpt": "Please visit: edelman.com The post Women For Change — The Unburied Casket By Edelman, Johannesburg appeared first on THEINSPIRATION.COM .",
-   "image": "",
+   "excerpt": "Women For Change carried a casket to the Union Buildings in South Africa to protest against gender-based violence. It was built 33.8% larger than normal and decorated with 5,578 purple beads, one for each woman murdered in a single year. The action supported a petition to have…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/95527-c08e3375.jpg",
    "day": "2026-12-11",
    "ts": "2026-12-11T02:07-03:00",
    "first_seen": "2026-12-19",
@@ -11229,7 +11355,7 @@ window.CIRCO = {
    "title": "Twix — The Christmas Compensation Scheme",
    "link": "https://theinspiration.com/2026/12/63256/",
    "excerpt": "With the Twix Christmas Compensation Scheme, the brand is taking on one of Christmas’ most overlooked injustices: being born during the festive season and ending up with one combined birthday and Christmas present. Fronted by Louis Tomlinson, who has a Christmas Eve birthday…",
-   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63259-0d68e691.jpg",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/95799-605d32b8.jpg",
    "day": "2026-12-09",
    "ts": "2026-12-09T06:22-03:00",
    "first_seen": "2026-12-09",
@@ -12544,7 +12670,7 @@ window.CIRCO = {
    "category": "Publi",
    "title": "Volvo Cars — The Volvo Cars Safety Standard By Volvo Gothenburg",
    "link": "https://theinspiration.com/2026/12/volvo-cars-the-volvo-cars-safety-standard-by-volvo-gothenburg/",
-   "excerpt": "The post Volvo Cars — The Volvo Cars Safety Standard By Volvo Gothenburg appeared first on THEINSPIRATION.COM .",
+   "excerpt": "Please visit: volvocars.com The post Volvo Cars — The Volvo Cars Safety Standard By Volvo Gothenburg appeared first on THEINSPIRATION.COM .",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/65789-f4c7c349.jpg",
    "day": "2026-12-06",
    "ts": "2026-12-06T01:24-03:00",
@@ -12978,7 +13104,7 @@ window.CIRCO = {
    "category": "Publi",
    "title": "Toyota — Escape Vehicle By Ogilvy, Athens",
    "link": "https://theinspiration.com/2026/12/toyota-escape-vehicle-by-ogilvy-athens/",
-   "excerpt": "Please visit: ogilvy.com The post Toyota — Escape Vehicle By Ogilvy, Athens appeared first on THEINSPIRATION.COM .",
+   "excerpt": "Reported domestic violence has risen sharply in Greece, while support organisations have lost funding. Toyota Hellas stepped in to support DIOTIMA, an organisation offering free legal and psychological help to survivors. The film uses the car as an image of a way out. The post…",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/65987-79f7b729.jpg",
    "day": "2026-12-04",
    "ts": "2026-12-04T21:20-03:00",
@@ -34929,20 +35055,6 @@ window.CIRCO = {
    "first_seen": "2026-11-09",
    "og_checked": false,
    "article": ""
-  },
-  {
-   "id": "https://musebyclios.com/?p=133956",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "How Ringer Sciences’ Yash Gad Uses AI to Help Marketers Weigh Opportunity and Risk",
-   "link": "https://musebyclios.com/2-minutes-with/how-ringer-sciences-yash-gad-uses-ai-to-help-marketers-determine-opportunity-and-risk/?utm_source=rss&utm_medium=rss&utm_campaign=how-ringer-sciences-yash-gad-uses-ai-to-help-marketers-determine-opportunity-and-risk",
-   "excerpt": "Dr. Yash Gad has 20 years of experience in AI and technology across healthcare, marketing, machine learning and analytics. He pioneered the application of custom AI models to merge digital media, proprietary datasets and public datasets to provide insights about the behaviors of…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/23140327/Yash-Gad.jpg",
-   "day": "2026-10-25",
-   "ts": "2026-10-25T10:00-03:00",
-   "first_seen": "2026-11-09",
-   "og_checked": true,
-   "article": "cd697708de50936b"
   }
  ]
 };
