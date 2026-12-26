@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-26T13:02-03:00",
+ "updated": "2026-12-26T14:51-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,62 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/diego-maradona-en-la-nueva-serie-de-harry-potter-la-guionista-explico-por-que-aparece-en-el-cuarto-del-protagonista",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Diego Maradona en la nueva serie de Harry Potter: la guionista explicó por qué aparece en el cuarto del protagonista",
+   "link": "https://www.filo.news/noticia/2026/12/26/diego-maradona-en-la-nueva-serie-de-harry-potter-la-guionista-explico-por-que-aparece-en-el-cuarto-del-protagonista",
+   "excerpt": "Francesca Gardiner reveló cómo surgió la idea de incluir una figurita del futbolista argentino en el espacio donde vive el joven mago y qué relación tiene con su personalidad.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/haaeewwwaao4z7059_re.jpg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T14:29-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "8f68fddc5931503f"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/jimena-baron-esta-internada-tras-recibir-un-trasplante-de-rinon-y-revelo-que-enfrento-una-enfermedad-en-silencio",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Jimena Barón está internada tras recibir un trasplante de riñón y reveló que enfrentó una enfermedad en silencio",
+   "link": "https://www.filo.news/noticia/2026/12/26/jimena-baron-esta-internada-tras-recibir-un-trasplante-de-rinon-y-revelo-que-enfrento-una-enfermedad-en-silencio",
+   "excerpt": "La cantante y actriz fue operada el 21 de diciembre en la Fundación Favaloro; le agradeció públicamente a Mari, la madrina de su hijo Morrison, quien le donó el órgano.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/capturadepantalla202612261425439918_re.png",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T14:22-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "5b4e7760868efb6c"
+  },
+  {
+   "id": "https://www.applesfera.com/curiosidades/despidos-masivos-jugada-maestra-apple-parecia-condenada-steve-jobs-tomo-riendas-cambio-su-historia-90-dias",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Despidos masivos y una jugada maestra: Apple parecía condenada, pero Steve Jobs tomó las riendas y cambió su historia en 90 días",
+   "link": "https://www.applesfera.com/curiosidades/despidos-masivos-jugada-maestra-apple-parecia-condenada-steve-jobs-tomo-riendas-cambio-su-historia-90-dias",
+   "excerpt": "En 1997, la situación dentro de Apple era de pura desesperación. En Cupertino estaban a tan solo unos meses de la bancarrota . Qué diferente a la Apple actual, ¿verdad? Este 2026 hemos visto cómo Apple llegó a máximos históricos y el futuro se presenta emocionante con la llegada…",
+   "image": "https://i.blogs.es/5c241e/steve-jobs/1024_2000.jpeg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T14:00-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "caedbaf9680ebf50"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/historico-cruce-en-la-nba-lebron-james-y-su-hijo-bronny-se-enfrentaron-por-primera-vez",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Histórico cruce en la NBA: Lebron James y su hijo Bronny se enfrentaron por primera vez",
+   "link": "https://www.filo.news/noticia/2026/12/26/historico-cruce-en-la-nba-lebron-james-y-su-hijo-bronny-se-enfrentaron-por-primera-vez",
+   "excerpt": "En la jornada de Navidad, ambos protagonizaron el primer duelo padre-hijo oficial de la liga en el triunfo de los 76ers por 126-104, donde el veterano alero amplió sus récords.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/images954657_re.jpg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T13:35-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "0dcd10206c1bf99f"
+  },
   {
    "id": "https://www.applesfera.com/apple-watch/estrenas-apple-watch-estas-seis-grandes-funciones-salud-que-acabas-ganar",
    "source": "Applesfera",
