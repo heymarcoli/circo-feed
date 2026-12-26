@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-25T16:05-03:00",
+ "updated": "2026-12-25T22:52-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,34 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.ciperchile.cl/?p=203378",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
+   "link": "https://www.ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica/?utm_source=rss&utm_medium=rss&utm_campaign=anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica",
+   "excerpt": "La entrada Anglo American y el desastre de Los Bronces: una crisis de seguridad pública se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/A_UNO_1789129-scaled.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T19:34-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": true,
+   "article": "3be7039864aa72dd"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/25/navidad-en-buenos-aires-realizaron-mas-de-4500-controles-de-alcoholemia-y-retuvieron-23-licencias",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Navidad en Buenos Aires: realizaron más de 4500 controles de alcoholemia y retuvieron 23 licencias",
+   "link": "https://www.filo.news/noticia/2026/12/25/navidad-en-buenos-aires-realizaron-mas-de-4500-controles-de-alcoholemia-y-retuvieron-23-licencias",
+   "excerpt": "Los operativos se desplegaron en las 15 comunas porteñas durante los festejos. La medición más alta fue de 2,03 gramos de alcohol por litro de sangre.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/25/2601015174580_re.jpg",
+   "day": "2026-12-25",
+   "ts": "2026-12-25T16:09-03:00",
+   "first_seen": "2026-12-25",
+   "og_checked": false,
+   "article": "d501cdd7b705ca4d"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/25/leandro-paredes-el-unico-jugador-del-futbol-sudamericano-entre-los-100-mejores-del-mundo-segun-the-guardian",
    "source": "Filo.News",
@@ -11282,7 +11310,7 @@ window.CIRCO = {
    "id": "https://theinspiration.com/?p=63269",
    "source": "The Inspiration",
    "category": "Publi",
-   "title": "Scopely — MONOPOLY GO! Friendship Pays",
+   "title": "Scopely — MONOPOLY GO! Friendship Pays By Omelet",
    "link": "https://theinspiration.com/2026/12/scopely-monopoly-go-friendship-pays/",
    "excerpt": "MONOPOLY GO! brings real-life best friends Scarlett Johansson and Chris Evans back together, with Will Ferrell returning as the iconic Mr. Monopoly, for the latest chapter of its MONOPOLY GO! Friendship Pays campaign. The campaign kicks off with ‘The Rent Collector’, a parody…",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63271-172c046f.jpg",
@@ -11324,7 +11352,7 @@ window.CIRCO = {
    "id": "https://theinspiration.com/?p=63262",
    "source": "The Inspiration",
    "category": "Publi",
-   "title": "Intermarché — The Christmas Wolf Returns",
+   "title": "Intermarché — The Christmas Wolf Returns By Romance",
    "link": "https://theinspiration.com/2026/12/intermarche-the-christmas-wolf-returns/",
    "excerpt": "After becoming a global sensation with more than a billion views, the Intermarché Christmas wolf is back for a second Christmas adventure. This time, he takes in a lost little wolf cub who has a very different appetite and sets out to teach him the joys of eating well. Set to…",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63263-b9f60426.jpg",
@@ -11352,7 +11380,7 @@ window.CIRCO = {
    "id": "https://theinspiration.com/?p=63256",
    "source": "The Inspiration",
    "category": "Publi",
-   "title": "Twix — The Christmas Compensation Scheme",
+   "title": "Twix — The Christmas Compensation Scheme By Adam&eveTBWA",
    "link": "https://theinspiration.com/2026/12/63256/",
    "excerpt": "With the Twix Christmas Compensation Scheme, the brand is taking on one of Christmas’ most overlooked injustices: being born during the festive season and ending up with one combined birthday and Christmas present. Fronted by Louis Tomlinson, who has a Christmas Eve birthday…",
    "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/95799-605d32b8.jpg",
