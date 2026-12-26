@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-26T14:51-03:00",
+ "updated": "2026-12-26T19:30-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,76 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/independiente-comenzo-la-pretemporada-con-gustavo-alvarez-como-nuevo-entrenador-y-luciano-nakis-como-presidente",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Independiente comenzó la pretemporada con Gustavo Álvarez como nuevo entrenador y Luciano Nakis como presidente",
+   "link": "https://www.filo.news/noticia/2026/12/26/independiente-comenzo-la-pretemporada-con-gustavo-alvarez-como-nuevo-entrenador-y-luciano-nakis-como-presidente",
+   "excerpt": "Los futbolistas se realizaron los chequeos médicos y tuvieron su primer encuentro con el cuerpo técnico y las nuevas autoridades del club. El Rojo comienza a preparar la temporada 2027.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/2612269226496_re.jpg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T19:00-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "035210399daa0781"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/incendio-en-tierra-santa-dos-trabajadores-fueron-asistidos-por-el-same-y-los-bomberos-trabajan-en-el-lugar",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Incendio en Tierra Santa: dos trabajadores fueron asistidos por el SAME y los bomberos trabajan en el lugar",
+   "link": "https://www.filo.news/noticia/2026/12/26/incendio-en-tierra-santa-dos-trabajadores-fueron-asistidos-por-el-same-y-los-bomberos-trabajan-en-el-lugar",
+   "excerpt": "Las llamas alcanzaron parte de las estructuras del predio ubicado en la Costanera Norte de Buenos Aires. Por el momento, se desconocen las causas del siniestro.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/capturadepantalla202612261741214560_re.png",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T17:39-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "f740aff69c3af468"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/clima-en-buenos-aires-como-sigue-el-tiempo-tras-las-lluvias-y-que-se-espera-para-ano-nuevo",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Clima en Buenos Aires: cómo sigue el tiempo tras las lluvias y qué se espera para Año Nuevo",
+   "link": "https://www.filo.news/noticia/2026/12/26/clima-en-buenos-aires-como-sigue-el-tiempo-tras-las-lluvias-y-que-se-espera-para-ano-nuevo",
+   "excerpt": "El Servicio Meteorológico Nacional anticipó una máxima de 30°C para este sábado. Las temperaturas volverán a subir durante los próximos días, con escasas probabilidades de precipitaciones.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/261226412scaled1224_re.jpg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T17:24-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "7fedc013e41d75b4"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/pity-alvarez-continua-internado-tras-sufrir-una-descompensacion-que-se-sabe-sobre-su-estado-de-salud",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Pity Álvarez continúa internado tras sufrir una descompensación: qué se sabe sobre su estado de salud",
+   "link": "https://www.filo.news/noticia/2026/12/26/pity-alvarez-continua-internado-tras-sufrir-una-descompensacion-que-se-sabe-sobre-su-estado-de-salud",
+   "excerpt": "Los abogados del músico difundieron un comunicado sobre su evolución. En paralelo, la defensa trabaja en la presentación de recursos contra la condena a 12 años de prisión.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/14011498017065_re.jpg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T16:16-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "fb869d6508e52d9f"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/26/estados-unidos-desplazo-a-china-como-destino-de-las-exportaciones-argentinas-que-productos-impulsaron-el-cambio",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Estados Unidos desplazó a China como destino de las exportaciones argentinas: qué productos impulsaron el cambio",
+   "link": "https://www.filo.news/noticia/2026/12/26/estados-unidos-desplazo-a-china-como-destino-de-las-exportaciones-argentinas-que-productos-impulsaron-el-cambio",
+   "excerpt": "El crecimiento de las ventas de petróleo y carne vacuna modificó el mapa del comercio exterior durante 2026. Un informe de la Universidad Austral y el CARI analizó los factores detrás de este escenario.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/26/14022199311710_re.jpg",
+   "day": "2026-12-26",
+   "ts": "2026-12-26T14:53-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "cac40fe82439d4da"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/26/diego-maradona-en-la-nueva-serie-de-harry-potter-la-guionista-explico-por-que-aparece-en-el-cuarto-del-protagonista",
    "source": "Filo.News",
@@ -3509,6 +3579,20 @@ window.CIRCO = {
    "article": "7835ecf2920f621e"
   },
   {
+   "id": "https://theinspiration.com/?p=99803",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "K2 Development — Block 7 By Modus Studio And Demark Studio",
+   "link": "https://theinspiration.com/2026/12/k2-development-block-7-by-modus-studio-and-demark-studio/",
+   "excerpt": "Redding, California, is getting its downtown back. Block 7 replaces the car park of a dead shopping mall with offices for a community college, 20 homes, shops at street level and a garage covered in shading and solar panels. The post K2 Development — Block 7 By Modus Studio And…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99795-b8dc02d3.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T11:14-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "713f0f0aa17e338f"
+  },
+  {
    "id": "https://musebyclios.com/?p=135586",
    "source": "Muse by Clio",
    "category": "Publi",
@@ -3579,6 +3663,34 @@ window.CIRCO = {
    "article": "af0376e83f6122a3"
   },
   {
+   "id": "https://theinspiration.com/?p=99854",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "University Of Victoria — University Of Victoria Indigenous Law Wing By Two Row Architect And Teeple Architects And Low Hammond Rowe Architects",
+   "link": "https://theinspiration.com/2026/12/university-of-victoria-university-of-victoria-indigenous-law-wing-by-two-row-architect-and-teeple-architects-and-low-hammond-rowe-architects/",
+   "excerpt": "The home of the world's first joint degree in Common Law and Indigenous Legal Orders. Three architecture firms, one of them Indigenous, answered the calls of Canada's Truth and Reconciliation Commission with a timber building close to the forest. The post University Of Victoria…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99847-5824786c.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T09:31-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "84e52349b56b3aab"
+  },
+  {
+   "id": "https://theinspiration.com/?p=100113",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "City Of Münster — York Elementary School By Hehn Scholz Pohl Architekten",
+   "link": "https://theinspiration.com/2026/12/city-of-munster-york-elementary-school-by-hehn-scholz-pohl-architekten/",
+   "excerpt": "A primary school on the listed York Barracks in Münster that brings back the original symmetry of the site. The facade is made of recycled bricks from the region, with red concrete details that pick up the sandstone next door. The post City Of Münster — York Elementary School By…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/100110-b77ebe6c.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T09:30-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "c1d44ea01969c3cd"
+  },
+  {
    "id": "https://www.theverge.com/?p=1059950",
    "source": "The Verge · IA",
    "category": "Tech + la IA",
@@ -3633,6 +3745,20 @@ window.CIRCO = {
    "first_seen": "2026-12-20",
    "og_checked": false,
    "article": "c0bc0433bb216cbb"
+  },
+  {
+   "id": "https://theinspiration.com/?p=99937",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Blossom — Blossom 2.0 By Studio 3.1",
+   "link": "https://theinspiration.com/2026/12/blossom-blossom-2-0-by-studio-3-1/",
+   "excerpt": "Kowloon City in Hong Kong is being redeveloped, and the small shop blossom moves along with it. The new place is designed by regular customers who wanted to keep the feeling of a hidden corner in the old alleys. The post Blossom — Blossom 2.0 By Studio 3.1 appeared first on…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99927-4f5104e1.jpg",
+   "day": "2026-12-20",
+   "ts": "2026-12-20T04:42-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "5ed4815062265d6f"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/19/deportivo-madryn-hizo-historia-vencio-a-colon-y-ascendio-por-primera-vez-a-la-primera-division",
@@ -3829,6 +3955,20 @@ window.CIRCO = {
    "first_seen": "2026-12-19",
    "og_checked": false,
    "article": "3ef3dc18a16b102c"
+  },
+  {
+   "id": "https://theinspiration.com/?p=99888",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Barn At Memhaven By Kevin Mitchell Architecture",
+   "link": "https://theinspiration.com/2026/12/barn-at-memhaven-by-kevin-mitchell-architecture/",
+   "excerpt": "A fire took two old barns, one of them from the 18th century. The new one keeps the simple silhouette but is planned for storage and offices, and for whatever it may need to become next. The post Barn At Memhaven By Kevin Mitchell Architecture appeared first on…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99883-bf5d58b2.jpg",
+   "day": "2026-12-19",
+   "ts": "2026-12-19T10:48-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "b278c21aca5e140a"
   },
   {
    "id": "https://musebyclios.com/?p=135573",
@@ -4249,6 +4389,20 @@ window.CIRCO = {
    "first_seen": "2026-12-18",
    "og_checked": false,
    "article": "b2828f05703bfb11"
+  },
+  {
+   "id": "https://theinspiration.com/?p=102661",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Park Lawn Lantern By Orangeink Design",
+   "link": "https://theinspiration.com/2026/12/park-lawn-lantern-by-orangeink-design/",
+   "excerpt": "A one-storey printing plant in Toronto keeps its jobs instead of making way for flats. It is now a workplace built around a central corridor, with a raised glass lantern that fills it with daylight. The post Park Lawn Lantern By Orangeink Design appeared first on…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/102656-176048f9.jpg",
+   "day": "2026-12-18",
+   "ts": "2026-12-18T14:47-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "b1587c56bb66a5c2"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/18/en-la-previa-al-casamiento-de-tini-y-de-paul-los-padres-de-la-estrella-viajaron-a-miami",
@@ -5593,6 +5747,20 @@ window.CIRCO = {
    "first_seen": "2026-12-17",
    "og_checked": false,
    "article": "d41f8c232bdcc1b7"
+  },
+  {
+   "id": "https://theinspiration.com/?p=100897",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Windsor Detroit Bridge Authority — Gordie Howe International Bridge By AECOM",
+   "link": "https://theinspiration.com/2026/12/windsor-detroit-bridge-authority-gordie-howe-international-bridge-by-aecom/",
+   "excerpt": "A new link between Canada and the United States across the Detroit River. The slim deck hangs from 220-metre towers in a fan of cables, and artist Douglas Coupland worked on the lighting. The post Windsor Detroit Bridge Authority — Gordie Howe International Bridge By AECOM…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/100893-222fadac.jpg",
+   "day": "2026-12-17",
+   "ts": "2026-12-17T09:26-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "d02706ff8470d699"
   },
   {
    "id": "https://www.applesfera.com/vision-pro/producto-muerto-apple-vision-pro-escasea-tiendas-razon-huele-a-despedida",
@@ -7415,6 +7583,20 @@ window.CIRCO = {
    "article": "851d67fead20e6b9"
   },
   {
+   "id": "https://theinspiration.com/?p=99403",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "W Apartment By Cuaik CDS",
+   "link": "https://theinspiration.com/2026/12/w-apartment-by-cuaik-cds/",
+   "excerpt": "A two-level apartment with a roof terrace in Mexico City, overlooking a garden and a lake. Cuaik CDS treated architecture, art and furniture as a single composition in brass, wood and stone, and kept everything else quiet. The post W Apartment By Cuaik CDS appeared first on…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99398-3df08385.jpg",
+   "day": "2026-12-15",
+   "ts": "2026-12-15T10:02-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "608e94ed765c12ca"
+  },
+  {
    "id": "https://www.applesfera.com/aplicaciones-os-x-1/chatgpt-que-controle-todo-tu-mac-voz-existe-se-llama-skydive-hay-truco-para-usarlo-espana",
    "source": "Applesfera",
    "category": "Mundo Apple",
@@ -7609,6 +7791,34 @@ window.CIRCO = {
    "first_seen": "2026-12-15",
    "og_checked": false,
    "article": "8039a4f488926d4c"
+  },
+  {
+   "id": "https://theinspiration.com/?p=99567",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "11M2 House By Scale50",
+   "link": "https://theinspiration.com/2026/12/11m2-house-by-scale50/",
+   "excerpt": "Eleven square metres is all this house in Ho Chi Minh City takes up. scale50 stacked the rooms and used light modular panels, which kept both the weight and the building work to a minimum beside a canal that is about to change completely. The post 11M2 House By Scale50 appeared…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99564-0fd98aa9.jpg",
+   "day": "2026-12-15",
+   "ts": "2026-12-15T05:22-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "faa9ab8de14532f6"
+  },
+  {
+   "id": "https://theinspiration.com/?p=102343",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "SAVVIA By WORC Studio",
+   "link": "https://theinspiration.com/2026/12/savvia-by-worc-studio/",
+   "excerpt": "A family restaurant built on memories of childhood cooking. Guests meet around a red stone table, and the kitchen is raised so the people cooking are part of the scene. The post SAVVIA By WORC Studio appeared first on THEINSPIRATION.COM .",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/102338-505b2132.jpg",
+   "day": "2026-12-15",
+   "ts": "2026-12-15T05:19-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "227889aabd61e53b"
   },
   {
    "id": "https://www.applesfera.com/seguridad/apple-puede-eliminar-tus-archivos-icloud-ios-27-3-no-que-parece",
@@ -9527,6 +9737,20 @@ window.CIRCO = {
    "first_seen": "2026-12-16",
    "og_checked": true,
    "article": "7d3f4bb0e1924525"
+  },
+  {
+   "id": "https://theinspiration.com/?p=99912",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Zhejiang Anji Construction Holding Group — Anji International Convention Center By International Frederic Rolland Architecture",
+   "link": "https://theinspiration.com/2026/12/zhejiang-anji-construction-holding-group-anji-international-convention-center-by-international-frederic-rolland-architecture/",
+   "excerpt": "The mountains around Anji, China, set the shape of this convention centre. Rows of steel trusses arch up along the roof like ridges behind each other, with a valley between them where people come in. The post Zhejiang Anji Construction Holding Group — Anji International…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/99904-f58e562c.jpg",
+   "day": "2026-12-11",
+   "ts": "2026-12-11T14:05-03:00",
+   "first_seen": "2026-12-26",
+   "og_checked": false,
+   "article": "7955f0524af20395"
   },
   {
    "id": "https://www.applesfera.com/ios/semana-que-viene-llega-ios-27-3-hay-razon-peso-para-actualizar-no-sus-novedades",
