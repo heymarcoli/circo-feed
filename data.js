@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-27T13:48-03:00",
+ "updated": "2026-12-27T15:16-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,34 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/el-credito-bancario-al-campo-alcanzo-un-record-de-usd8-3-billones-impulsado-por-los-prestamos-en-dolares",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El crédito bancario al campo alcanzó un récord de $8,3 billones impulsado por los préstamos en dólares",
+   "link": "https://www.filo.news/noticia/2026/12/27/el-credito-bancario-al-campo-alcanzo-un-record-de-usd8-3-billones-impulsado-por-los-prestamos-en-dolares",
+   "excerpt": "Según un informe de la Bolsa de Comercio de Rosario, los préstamos al sector crecieron un 10,9% real interanual en septiembre. La moneda extranjera concentró el 75% del total.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/edoardobusti5ofkcfqk3qunsplash7880_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T14:53-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "8d76e457b38b5bdc"
+  },
+  {
+   "id": "https://www.applesfera.com/curiosidades/mayor-regalo-navidad-hizo-cofundador-apple-a-sus-primeros-empleados-10-millones-dolares-porque-quiso-1",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "El mayor regalo de Navidad lo hizo el cofundador de Apple a sus primeros empleados: 10 millones de dólares porque quiso",
+   "link": "https://www.applesfera.com/curiosidades/mayor-regalo-navidad-hizo-cofundador-apple-a-sus-primeros-empleados-10-millones-dolares-porque-quiso-1",
+   "excerpt": "Aunque Apple fue fundada en 1976, la empresa no salió a bolsa hasta el 12 de diciembre de 1980, con una oferta pública inicial (IPO) a un precio de 22 dólares por acción. Al año siguiente, Steve Wozniak abandonó la empresa . «Mi objetivo no era ganar mucho dinero. Era construir…",
+   "image": "https://i.blogs.es/31b5d7/wozniak/1024_2000.jpeg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T14:00-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "1091975468b9bc12"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/27/quieren-exterminarnos-dura-advertencia-de-silvio-rodriguez-ante-el-avance-de-ee-uu-en-cuba",
    "source": "Filo.News",
@@ -1706,7 +1734,7 @@ window.CIRCO = {
    "id": "https://musebyclios.com/?p=135606",
    "source": "Muse by Clio",
    "category": "Publi",
-   "title": "Race to Identify the Visual Puns Hyping Peugeot’s E-208 GTi",
+   "title": "Race to Spot the Visual Puns Hyping Peugeot’s E-208 GTi",
    "link": "https://musebyclios.com/advertising/race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti/?utm_source=rss&utm_medium=rss&utm_campaign=race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti",
    "excerpt": "Drivers, start your engines! But don’t floor it. You’re just tooling through town. Motorsport cues are everywhere—including sidewalks, cafes, markets and balconies—as BETC introduces the Peugeot E-208 GTi. Thankfully, dude behind the wheel obeys the laws of the road. “For the…",
    "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/12/22094459/p3.jpg",
