@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-27T15:16-03:00",
+ "updated": "2026-12-27T19:41-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,104 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/drones-en-las-rutas-a-la-costa-atlantica-que-infracciones-detectaran-y-cuanto-costaran-las-multas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Drones en las rutas a la Costa Atlántica: qué infracciones detectarán y cuánto costarán las multas",
+   "link": "https://www.filo.news/noticia/2026/12/27/drones-en-las-rutas-a-la-costa-atlantica-que-infracciones-detectaran-y-cuanto-costaran-las-multas",
+   "excerpt": "El Gobierno bonaerense pondrá en marcha este lunes un sistema de vigilancia aérea que abarcará 880 kilómetros. Los dispositivos podrán registrar conductas peligrosas incluso durante la noche.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/720399747_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T19:11-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "8f95a2484441e08c"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/detuvieron-en-sarandi-a-un-hombre-acusado-de-participar-en-un-robo-en-el-barrio-porteno-de-monserrat",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Detuvieron en Sarandí a un hombre acusado de participar en un robo en el barrio porteño de Monserrat",
+   "link": "https://www.filo.news/noticia/2026/12/27/detuvieron-en-sarandi-a-un-hombre-acusado-de-participar-en-un-robo-en-el-barrio-porteno-de-monserrat",
+   "excerpt": "La Policía de la Ciudad logró identificar al acusado mediante las cámaras de seguridad y la patente del vehículo utilizado durante el hecho. El hombre tiene 30 años y registra antecedentes penales.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/7203721128_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T18:19-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "f4d7dfcc644a4749"
+  },
+  {
+   "id": "https://bencorde.com/blog/claude-duet-asistente-personal-podcast/",
+   "source": "Benjamín Cordero",
+   "category": "Tech + la IA",
+   "title": "Cómo convertí a Claude Duet en mi asistente personal",
+   "link": "https://bencorde.com/blog/claude-duet-asistente-personal-podcast/",
+   "excerpt": "La regla que uso para separar canales de proyectos y el podcast que me anuncia los pendientes del día con dos voces.",
+   "image": "https://bencorde.com/blog/claude-duet-asistente-personal-podcast/imagenes/portada.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T18:02-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": true,
+   "article": "d8d4a8286e2bf89c"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/franco-colapinto-en-la-formula-1-por-que-alpine-suspendio-sus-actividades-hasta-enero-de-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Franco Colapinto en la Fórmula 1: por qué Alpine suspendió sus actividades hasta enero de 2027",
+   "link": "https://www.filo.news/noticia/2026/12/27/franco-colapinto-en-la-formula-1-por-que-alpine-suspendio-sus-actividades-hasta-enero-de-2027",
+   "excerpt": "La FIA estableció un receso obligatorio de nueve días para todas las escuderías. Durante ese período, los equipos no podrán avanzar en el diseño ni en la fabricación de sus autos.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/26122780817109_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T17:38-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "ab6f24502bef2bfd"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/pami-que-cambia-en-el-retiro-de-medicamentos-en-farmacias-a-partir-del-1-de-enero-de-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "PAMI: qué cambia en el retiro de medicamentos en farmacias a partir del 1° de enero de 2027",
+   "link": "https://www.filo.news/noticia/2026/12/27/pami-que-cambia-en-el-retiro-de-medicamentos-en-farmacias-a-partir-del-1-de-enero-de-2027",
+   "excerpt": "El organismo incorporará un mecanismo de validación digital que permitirá identificar a quienes retiran los remedios. La medida no modificará los porcentajes de cobertura vigentes.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/2606240074626_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T16:16-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "6aff486d578be3ce"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/inundaciones-en-el-litoral-ya-hay-10-000-evacuados-y-el-rio-paraguay-supero-su-record-historico",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Inundaciones en el Litoral: ya hay 10.000 evacuados y el río Paraguay superó su récord histórico",
+   "link": "https://www.filo.news/noticia/2026/12/27/inundaciones-en-el-litoral-ya-hay-10-000-evacuados-y-el-rio-paraguay-supero-su-record-historico",
+   "excerpt": "Las crecidas de los ríos Paraguay, Paraná y Uruguay mantienen en emergencia a varias provincias. Formosa, Corrientes y Chaco concentran algunos de los mayores impactos, mientras el Gobierno nacional giró $19.500 millones en ATN para asistir a los distritos afectados.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/ciberataque473208_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T15:38-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "ba2873a4ace20604"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/27/inundaciones-en-corrientes-el-gobierno-nacional-se-comprometio-a-financiar-obras-de-defensas-costeras",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Inundaciones en Corrientes: el Gobierno nacional se comprometió a financiar obras de defensas costeras",
+   "link": "https://www.filo.news/noticia/2026/12/27/inundaciones-en-corrientes-el-gobierno-nacional-se-comprometio-a-financiar-obras-de-defensas-costeras",
+   "excerpt": "El anuncio se realizó tras la visita de Karina Milei y una comitiva de funcionarios nacionales. La crecida del Paraná ya dejó más de 10.000 damnificados en las seis provincias del Litoral.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/27/2612275112459_re.jpg",
+   "day": "2026-12-27",
+   "ts": "2026-12-27T15:33-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "707a4d8c4e219395"
+  },
   {
    "id": "https://www.filo.news/noticia/2026/12/27/el-credito-bancario-al-campo-alcanzo-un-record-de-usd8-3-billones-impulsado-por-los-prestamos-en-dolares",
    "source": "Filo.News",
@@ -11797,6 +11895,20 @@ window.CIRCO = {
    "article": "16cf806ff3f533a1"
   },
   {
+   "id": "https://theinspiration.com/?p=101180",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "Vineyard Residence By Clayton Korte",
+   "link": "https://theinspiration.com/2026/12/vineyard-residence-by-clayton-korte/",
+   "excerpt": "A T-shaped home on a hill above 50 acres of vines. It is only one room wide, so daylight and breeze pass right through, and the bedroom wing works as a windbreak for the terraces. The post Vineyard Residence By Clayton Korte appeared first on THEINSPIRATION.COM .",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/101175-b94fb85c.jpg",
+   "day": "2026-12-09",
+   "ts": "2026-12-09T12:15-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "63cb2c907735328a"
+  },
+  {
    "id": "https://www.filo.news/noticia/2026/12/09/arrastre-un-mar-sin-control-el-primer-documental-argentino-que-expone-el-impacto-de-la-pesca-de-arrastre",
    "source": "Filo.News",
    "category": "Notis",
@@ -12173,6 +12285,20 @@ window.CIRCO = {
    "first_seen": "2026-12-09",
    "og_checked": false,
    "article": "e2f15c248a75afc9"
+  },
+  {
+   "id": "https://theinspiration.com/?p=100085",
+   "source": "The Inspiration",
+   "category": "Publi",
+   "title": "42UP By AR Studio D’Architectures",
+   "link": "https://theinspiration.com/2026/12/42up-by-ar-studio-darchitectures/",
+   "excerpt": "How do you double the size of a Paris school without using more land? Go up. AR Studio placed five light floors above the 1962 building, carried by a 42-metre beam, and wrapped old and new in white aluminium. The post 42UP By AR Studio D’Architectures appeared first on…",
+   "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/100079-64fe3cbc.jpg",
+   "day": "2026-12-09",
+   "ts": "2026-12-09T05:46-03:00",
+   "first_seen": "2026-12-27",
+   "og_checked": false,
+   "article": "49e0a8499a7a8b97"
   },
   {
    "id": "https://www.reasonwhy.es/actualidad/burger-king-brasil-fotografias-blanco-negro-eliminacion-colorantes-artificiales",
