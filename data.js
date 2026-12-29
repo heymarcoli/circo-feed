@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-29T14:43-03:00",
+ "updated": "2026-12-29T17:31-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,6 +65,48 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.filo.news/noticia/2026/12/29/guillermo-coppola-fue-internado-de-urgencia",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Guillermo Coppola fue internado de urgencia",
+   "link": "https://www.filo.news/noticia/2026/12/29/guillermo-coppola-fue-internado-de-urgencia",
+   "excerpt": "El ex mánager deportivo fue ingresado al Sanatorio Finochietto por una infección en una pierna.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/29/coppola1275_re.jpg",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T16:46-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": false,
+   "article": "5c45ea6fc52980c3"
+  },
+  {
+   "id": "https://www.applesfera.com/airpods/fallo-airpods-pro-3-se-esta-comiendo-almacenamiento-algunos-iphone",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Un fallo de los AirPods Pro 3 se está comiendo el almacenamiento de algunos iPhone",
+   "link": "https://www.applesfera.com/airpods/fallo-airpods-pro-3-se-esta-comiendo-almacenamiento-algunos-iphone",
+   "excerpt": "Los datos del sistema del iPhone son un misterio . Están ahí, en gris y al final de la lista del almacenamiento, y nunca sabes muy bien qué guardan. Unas veces crecen, otras bajan y, por mucho que quieras borrarlos, Apple no nos da ningún botón para hacerlo. Parte de la…",
+   "image": "https://i.blogs.es/064dfd/airpods/1024_2000.jpeg",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T15:00-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": false,
+   "article": "eb125be0adc3199e"
+  },
+  {
+   "id": "https://www.ciperchile.cl/?p=203433",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Informe de la PDI descartó presencia de droga en el decomiso que originó el caso de la histórica incautación de “narcomaderas”",
+   "link": "https://www.ciperchile.cl/2026/12/29/informe-de-la-pdi-descarto-presencia-de-droga-en-el-decomiso-que-origino-el-caso-de-la-historica-incautacion-de-narcomaderas/?utm_source=rss&utm_medium=rss&utm_campaign=informe-de-la-pdi-descarto-presencia-de-droga-en-el-decomiso-que-origino-el-caso-de-la-historica-incautacion-de-narcomaderas",
+   "excerpt": "La entrada Informe de la PDI descartó presencia de droga en el decomiso que originó el caso de la histórica incautación de “narcomaderas” se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/WEB-madera.png",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T14:47-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": true,
+   "article": "b1e6927661ac3a24"
+  },
+  {
    "id": "https://www.ciperchile.cl/?p=203430",
    "source": "CIPER",
    "category": "Notis",
@@ -79,6 +121,20 @@ window.CIRCO = {
    "article": "6362dd6c2173dca3"
   },
   {
+   "id": "https://www.filo.news/noticia/2026/12/29/jimena-baron-hablo-tras-recibir-un-trasplante-de-rinon-mi-vida-cambio-para-siempre",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Jimena Barón habló tras recibir un trasplante de riñón: \"Mi vida cambió para siempre\"",
+   "link": "https://www.filo.news/noticia/2026/12/29/jimena-baron-hablo-tras-recibir-un-trasplante-de-rinon-mi-vida-cambio-para-siempre",
+   "excerpt": "Luego de un gran hermetismo, la cantante grabó un video para agradecer y actualizar la información sobre su salud en esta nueva etapa.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/29/jimena17741_re.png",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T14:29-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": false,
+   "article": "e25fa3450f1b12f8"
+  },
+  {
    "id": "yt:video:WT8ZdDHtS_8",
    "source": "Greg Isenberg",
    "category": "Tech + la IA",
@@ -91,6 +147,20 @@ window.CIRCO = {
    "first_seen": "2026-12-29",
    "og_checked": false,
    "article": "ad9ea92cde9a67e7"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/29/cumbre-en-capital-humano-pettovello-y-la-cgt-pactaron-una-agenda-para-febrero",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Cumbre en Capital Humano: Pettovello y la CGT pactaron una agenda para febrero",
+   "link": "https://www.filo.news/noticia/2026/12/29/cumbre-en-capital-humano-pettovello-y-la-cgt-pactaron-una-agenda-para-febrero",
+   "excerpt": "La ministra encabezó en soledad su primera reunión oficial con la cúpula sindical, que llevó reclamos por empleo formal, pymes y paritarias sin techo.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/29/filo1265013_re.png",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T14:22-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": false,
+   "article": "b2156341860c465a"
   },
   {
    "id": "https://bencorde.com/blog/juego-limpiar-rio-mapocho/",
@@ -121,6 +191,20 @@ window.CIRCO = {
    "article": "8c14989f19eef5a2"
   },
   {
+   "id": "https://www.filo.news/noticia/2026/12/29/burlando-exigira-la-detencion-efectiva-de-felicitas-alvite-luego-de-su-condena-por-la-muerte-de-walter-armand",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Burlando exigirá la detención efectiva de Felicitas Alvite luego de su condena por la muerte de Walter Armand",
+   "link": "https://www.filo.news/noticia/2026/12/29/burlando-exigira-la-detencion-efectiva-de-felicitas-alvite-luego-de-su-condena-por-la-muerte-de-walter-armand",
+   "excerpt": "La querella de la familia de Walter Armand solicitará en la Justicia bonaerense que la joven sea trasladada a una cárcel común.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/29/filo1276409_re.png",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T13:36-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": false,
+   "article": "58b859054012c7a4"
+  },
+  {
    "id": "https://www.applesfera.com/app-store/chatgpt-vuelve-a-adelantar-a-apple-esta-vez-le-ha-dado-donde-duele-apps-iphone",
    "source": "Applesfera",
    "category": "Mundo Apple",
@@ -133,6 +217,20 @@ window.CIRCO = {
    "first_seen": "2026-12-29",
    "og_checked": false,
    "article": "dafffd2486c3a3fc"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/29/caso-usdlibra-la-justicia-rechazo-otro-planteo-de-la-fiscalia-anticorrupcion-para-investigar-a-milei",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Caso $LIBRA: la Justicia rechazó otro planteo de la fiscalía anticorrupción para investigar a Milei",
+   "link": "https://www.filo.news/noticia/2026/12/29/caso-usdlibra-la-justicia-rechazo-otro-planteo-de-la-fiscalia-anticorrupcion-para-investigar-a-milei",
+   "excerpt": "El tribunal ratificó que el organismo no está legitimado para intervenir ni para revertir los sobreseimientos de Javier Milei, Karina Milei y otros nueve imputados.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/29/2604259081983_re.jpg",
+   "day": "2026-12-29",
+   "ts": "2026-12-29T12:51-03:00",
+   "first_seen": "2026-12-29",
+   "og_checked": false,
+   "article": "00a91f730777f80e"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/29/caso-usdlibra-la-justicia-volvio-a-rechazar-la-intervencion-de-la-pia-contra-milei",
@@ -586,7 +684,7 @@ window.CIRCO = {
    "id": "https://www.filo.news/noticia/2026/12/28/jimena-baron-recibio-el-alta-el-mensaje-de-matias-palleiro-para-mary-su-donante",
    "source": "Filo.News",
    "category": "Notis",
-   "title": "Jimena Barón recibió el alta: el mensaje de Matías Palleiro para Mary, su donante",
+   "title": "Jimena Barón recibió el alta: el mensaje de Matías Palleiro para Mari, su donante",
    "link": "https://www.filo.news/noticia/2026/12/28/jimena-baron-recibio-el-alta-el-mensaje-de-matias-palleiro-para-mary-su-donante",
    "excerpt": "La cantante se sometió a un trasplante de riñón que le donó quien fuera su niñera y hoy es la madrina de su hijo.",
    "image": "https://assets.dev-filo.dift.io/img/2026/12/28/hicimoscumbredelmorromsbravoquenostocsubirhastaahora.estavezfueensilenciono7345_re.jpg",
