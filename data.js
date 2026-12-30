@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-30T14:27-03:00",
+ "updated": "2026-12-30T16:56-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -65,6 +65,90 @@ window.CIRCO = {
  "errors": [],
  "items": [
   {
+   "id": "https://www.ciperchile.cl/?p=203518",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "Fiscal Carrera y formalización de Chadwick: “Por ahora no, pero no es que esa puerta esté cerrada”",
+   "link": "https://www.ciperchile.cl/2026/12/30/fiscal-carrera-y-formalizacion-de-chadwick-por-ahora-no-pero-no-es-que-esa-puerta-este-cerrada/?utm_source=rss&utm_medium=rss&utm_campaign=fiscal-carrera-y-formalizacion-de-chadwick-por-ahora-no-pero-no-es-que-esa-puerta-este-cerrada",
+   "excerpt": "La entrada Fiscal Carrera y formalización de Chadwick: “Por ahora no, pero no es que esa puerta esté cerrada” se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/Web_Carrera.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T16:35-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": true,
+   "article": "26be448014a1dc31"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/nazarena-di-serio-mi-padre-no-queria-que-yo-naciera",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Nazarena Di Serio: \"Mi padre no quería que yo naciera\"",
+   "link": "https://www.filo.news/noticia/2026/12/30/nazarena-di-serio-mi-padre-no-queria-que-yo-naciera",
+   "excerpt": "La periodista que se destaca todas las mañanas junto a Moria, habló de su infancia y las dificultades que atravesó junto a su madre.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/naza4339_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T15:43-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "2e06960c4cfc82dc"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/fracaso-la-paritaria-estatal-y-ate-advirtio-que-no-habra-paz-social-en-2027",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Fracasó la paritaria estatal y ATE advirtió que no habrá \"paz social\" en 2027",
+   "link": "https://www.filo.news/noticia/2026/12/30/fracaso-la-paritaria-estatal-y-ate-advirtio-que-no-habra-paz-social-en-2027",
+   "excerpt": "El sindicato había pedido una suma fija de $500.000 y aumentos sobre la inflación; UPCN, en cambio, no anticipó medidas de fuerza por el momento.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/filo1383792_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T15:03-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "c84e453c7d0ecdf7"
+  },
+  {
+   "id": "https://www.applesfera.com/ios/ios-27-3-esconde-funcion-muy-util-que-apple-todavia-tiene-apagada",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "iOS 27.3 esconde una función muy útil que Apple todavía tiene apagada",
+   "link": "https://www.applesfera.com/ios/ios-27-3-esconde-funcion-muy-util-que-apple-todavia-tiene-apagada",
+   "excerpt": "Apple prueba muchas más cosas de las que acaba enseñando. Algunas incluso están en la versión de iOS que estamos utilizando, pero apagadas para que nadie pueda usarlas. Aunque lo de nadie es relativo, porque hay quien se dedica a buscarlas, encenderlas y grabarlas en vídeo para…",
+   "image": "https://i.blogs.es/b18c18/fotos-27.3/1024_2000.jpeg",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T15:00-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "47fa55d3b8acca2c"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/emanuel-ortega-hablo-tras-confirmarse-el-divorcio-con-julieta-prandi-fue-todo-muy-violento",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Emanuel Ortega habló tras confirmarse el divorcio con Julieta Prandi: \"Fue todo muy violento\"",
+   "link": "https://www.filo.news/noticia/2026/12/30/emanuel-ortega-hablo-tras-confirmarse-el-divorcio-con-julieta-prandi-fue-todo-muy-violento",
+   "excerpt": "El cantante habló con los medios y negó una reconciliación al tiempo que explicó que es tiempo de ordenar las cosas.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/ortega2111_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T14:47-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "1876bd8646304138"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/mauricio-macri-apoyo-el-ataque-de-trump-en-cuba-y-reforzo-su-cercania-con-milei",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Mauricio Macri apoyó el ataque de Trump en Cuba y reforzó su cercanía con Milei",
+   "link": "https://www.filo.news/noticia/2026/12/30/mauricio-macri-apoyo-el-ataque-de-trump-en-cuba-y-reforzo-su-cercania-con-milei",
+   "excerpt": "La postura partidaria se publicó mientras el Presidente y la Cancillería respaldaban la ofensiva ante la condena de la región.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/filo1373902_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T14:22-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "b8cfdab8a668d1e9"
+  },
+  {
    "id": "https://www.applesfera.com/apple-tv/acaba-ano-tengo-claro-cual-mejor-serie-apple-tv-2026-mejor-que-tendra-nueva-temporada",
    "source": "Applesfera",
    "category": "Mundo Apple",
@@ -77,6 +161,20 @@ window.CIRCO = {
    "first_seen": "2026-12-30",
    "og_checked": false,
    "article": "e1b3712bfa2ffdd3"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/reforma-educativa-en-las-secundarias-bonaerenses-que-pasara-con-las-materias-adeudadas",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Reforma educativa en las secundarias bonaerenses: qué pasará con las materias adeudadas",
+   "link": "https://www.filo.news/noticia/2026/12/30/reforma-educativa-en-las-secundarias-bonaerenses-que-pasara-con-las-materias-adeudadas",
+   "excerpt": "El esquema diferencia la recuperación de contenidos del año en curso y los de ciclos anteriores; las modificaciones se aplicarán desde 2027.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/filo1363319_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T13:34-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "8db4d70d41e4f166"
   },
   {
    "id": "https://www.ciperchile.cl/?p=203447",
@@ -133,6 +231,20 @@ window.CIRCO = {
    "first_seen": "2026-12-30",
    "og_checked": false,
    "article": "bc2a78302fb0ba71"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/la-aprobacion-de-milei-cayo-11-puntos-en-2026-segun-una-encuesta",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "La aprobación de Milei cayó 11 puntos en 2026, según una encuesta",
+   "link": "https://www.filo.news/noticia/2026/12/30/la-aprobacion-de-milei-cayo-11-puntos-en-2026-segun-una-encuesta",
+   "excerpt": "Un estudio de Poliarquía indica que el mandatario perdió apoyo entre distintos sectores de sus votantes.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/noname7231_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T12:30-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "ec1be667a0f2f2f0"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/30/milei-perdio-11-puntos-de-ap",
@@ -1050,7 +1162,7 @@ window.CIRCO = {
    "category": "Mundo Apple",
    "title": "GTA VI ya funciona en Mac: cómo lo han conseguido y hasta qué punto es nativo",
    "link": "https://www.applesfera.com/juegos-os-x/gta-6-funciona-mac-como-han-conseguido-que-punto-nativo",
-   "excerpt": "Grand Theft Auto VI llegó oficialmente el 19 de noviembre de 2026 a PlayStation 5 y Xbox Series X|S. Rockstar Games todavía no ha publicado una versión para Windows ( se rumorea Enero de 2027 ) ni ha anunciado planes para macOS. Sin embargo, apenas unas semanas después de su…",
+   "excerpt": "Grand Theft Auto VI llegó oficialmente el 19 de noviembre de 2026 a PlayStation 5 y Xbox Series X|S. Rockstar Games todavía no ha publicado una versión para Windows ( se rumorea primer trimestre de 2027 ) ni ha anunciado planes para macOS. Sin embargo, apenas unas semanas…",
    "image": "https://i.blogs.es/ee0e55/gta-vi-mac-port-analisis-10/1024_2000.jpeg",
    "day": "2026-12-29",
    "ts": "2026-12-29T09:13-03:00",
