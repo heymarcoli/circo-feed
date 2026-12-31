@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-31T14:42-03:00",
+ "updated": "2026-12-31T17:16-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -32,11 +32,6 @@ window.CIRCO = {
    "feed": "https://bencorde.com/feed.xml"
   },
   {
-   "name": "The Inspiration",
-   "category": "Publi",
-   "feed": "https://theinspiration.com/feed/"
-  },
-  {
    "name": "Muse by Clio",
    "category": "Publi",
    "feed": "https://musebyclios.com/feed/"
@@ -62,8 +57,97 @@ window.CIRCO = {
    "feed": "https://www.ciperchile.cl/feed/"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "url": "https://theinspiration.com/",
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ ],
  "items": [
+  {
+   "id": "yt:video:RvuCK8t9o7Y",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "Start a data brokering businesses",
+   "link": "https://www.youtube.com/shorts/RvuCK8t9o7Y",
+   "excerpt": "Ras Mic comes back on the pod to talk through where we see opportunity in 2027. He sorts ideas by barrier to entry: the easier a business is to start, the better you have to be to win. From there we get into four bets, which are fine-tuning small models for companies, selling…",
+   "image": "https://i3.ytimg.com/vi/RvuCK8t9o7Y/hqdefault.jpg",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T16:00-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "9afeec26760a83e1"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/mauro-icardi-desmintio-los-rumores-sobre-la-posibilidad-de-jugar-en-la-argentina-jamas-me-ofreci-a-ningun-club",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Mauro Icardi desmintió los rumores sobre la posibilidad de jugar en la Argentina: \"Jamás me ofrecí a ningún club\"",
+   "link": "https://www.filo.news/noticia/2026/12/31/mauro-icardi-desmintio-los-rumores-sobre-la-posibilidad-de-jugar-en-la-argentina-jamas-me-ofreci-a-ningun-club",
+   "excerpt": "El delantero argentino publicó un extenso mensaje sus redes sociales para aclarar su futuro profesional.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/icardi4677_re.jpg",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T14:54-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "6295ba0d84ba2a25"
+  },
+  {
+   "id": "https://www.ciperchile.cl/?p=203564",
+   "source": "CIPER",
+   "category": "Notis",
+   "title": "2026: un año de emergencia económica",
+   "link": "https://www.ciperchile.cl/2026/12/31/2026-un-ano-de-emergencia-economica/?utm_source=rss&utm_medium=rss&utm_campaign=2026-un-ano-de-emergencia-economica",
+   "excerpt": "La entrada 2026: un año de emergencia económica se publicó primero en CIPER Chile .",
+   "image": "",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T14:50-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": true,
+   "article": ""
+  },
+  {
+   "id": "yt:video:FmCkfcsKK74",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "Build apps for normal people",
+   "link": "https://www.youtube.com/shorts/FmCkfcsKK74",
+   "excerpt": "Find out if your business is agent-first: https://clickhubspot.com/o37g Ras Mic comes back on the pod to talk through where we see opportunity in 2027. He sorts ideas by barrier to entry: the easier a business is to start, the better you have to be to win. From there we get into…",
+   "image": "https://i3.ytimg.com/vi/FmCkfcsKK74/hqdefault.jpg",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T14:31-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "b9c74dd34dd7396d"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/agenda-filo-los-mejores-espectaculos-que-no-te-podes-perder",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Agenda Filo: los mejores espectáculos que no te podes perder",
+   "link": "https://www.filo.news/noticia/2026/12/31/agenda-filo-los-mejores-espectaculos-que-no-te-podes-perder",
+   "excerpt": "Te dejamos las opciones más destacadas de la cartelera para que elijas cuál de todas será tu próxima salida.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/agendaaa9630_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T14:21-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "ba3c0f8387d65ccf"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/denuncian-a-gildo-insfran-por-violacion-sistematica-de-los-derechos-humanos-en-formosa",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Denuncian a Gildo Insfrán por “violación sistemática de los derechos humanos” en Formosa",
+   "link": "https://www.filo.news/noticia/2026/12/31/denuncian-a-gildo-insfran-por-violacion-sistematica-de-los-derechos-humanos-en-formosa",
+   "excerpt": "El senador de La Libertad Avanza radicó la presentación penal en la Ciudad de Buenos Aires e incluyó acusaciones por delitos de lesa humanidad y detenciones arbitrarias.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t171535.9602041_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T14:19-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "3141b4815916c4a1"
+  },
   {
    "id": "https://www.applesfera.com/curiosidades/a-pregunta-jovenes-deberian-tener-movil-no-a-cierta-edad-steve-jobs-tenia-respuesta-hablar",
    "source": "Applesfera",
@@ -77,6 +161,20 @@ window.CIRCO = {
    "first_seen": "2026-12-31",
    "og_checked": false,
    "article": "e3cb969143112baa"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/el-gobernador-sadir-profundizo-la-ruptura-con-morales-y-modifico-su-gabinete-en-jujuy",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "El gobernador Sadir profundizó la ruptura con Morales y modificó su gabinete en Jujuy",
+   "link": "https://www.filo.news/noticia/2026/12/31/el-gobernador-sadir-profundizo-la-ruptura-con-morales-y-modifico-su-gabinete-en-jujuy",
+   "excerpt": "Todavía no se informó quién reemplazará a Juan Carlos Abud Robles, uno de los funcionarios que permanecía en el cargo desde la gestión anterior.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t160810.3844286_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T13:36-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "1e39f5568940ed5a"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/31/leandro-paredes-fue-elegido-como-el-rey-de-america-2026",
@@ -105,6 +203,20 @@ window.CIRCO = {
    "first_seen": "2026-12-31",
    "og_checked": false,
    "article": "5cd058335c659cee"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/alerta-en-la-frontera-paraguay-ordeno-la-evacuacion-de-una-ciudad-lindera-con-formosa",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Alerta en la frontera: Paraguay ordenó la evacuación de una ciudad lindera con Formosa",
+   "link": "https://www.filo.news/noticia/2026/12/31/alerta-en-la-frontera-paraguay-ordeno-la-evacuacion-de-una-ciudad-lindera-con-formosa",
+   "excerpt": "La Presidencia advirtió a las familias sobre la obligación legal de proteger a los menores y recordó que hay albergues habilitados por la crecida del río.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t144141.4212670_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T12:51-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "03656f5ddf16697d"
   },
   {
    "id": "https://www.ciperchile.cl/?p=203555",
