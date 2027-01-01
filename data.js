@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-31T23:15-03:00",
+ "updated": "2027-01-01T14:56-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,132 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2027/01/01/aumentan-los-colectivos-el-subte-y-los-peajes-en-enero-de-2027-cuanto-costara-viajar-en-el-amba",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Aumentan los colectivos, el subte y los peajes en enero de 2027: cuánto costará viajar en el AMBA",
+   "link": "https://www.filo.news/noticia/2027/01/01/aumentan-los-colectivos-el-subte-y-los-peajes-en-enero-de-2027-cuanto-costara-viajar-en-el-amba",
+   "excerpt": "La Ciudad de Buenos Aires aplicó una actualización del 3,5% en el transporte público y del 1,5% en las autopistas porteñas. En territorio bonaerense, el incremento será del 3,8%.",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/251102802scaled4580_re.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T14:33-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "505acb20e51d35be"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1063985",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T13:56-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": true,
+   "article": "a0a8d0eb19650056"
+  },
+  {
+   "id": "https://www.applesfera.com/curiosidades/barritas-energeticas-silencios-minutos-tactica-militar-tim-cook-para-poner-cuerdas-a-sus-proveedores",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Barritas energéticas y silencios de minutos: la táctica militar de Tim Cook para poner contra las cuerdas a sus proveedores",
+   "link": "https://www.applesfera.com/curiosidades/barritas-energeticas-silencios-minutos-tactica-militar-tim-cook-para-poner-cuerdas-a-sus-proveedores",
+   "excerpt": "Tim Cook, CEO de Apple hasta agosto del pasado año, podía pasar horas sentado frente a una mesa de reuniones encadenando preguntas hasta dar con alguna respuesta convincente. Pero lo hacia con la paciencia que le caracterizó siempre y, si acaso, recurría a barritas energéticas…",
+   "image": "https://i.blogs.es/ce88db/tim-cook-apple/1024_2000.jpeg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T13:00-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "0d4191ff44c4e249"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2027/01/01/inundaciones-en-el-norte-y-el-litoral-2027-comenzo-con-25-puertos-en-estado-de-evacuacion-y-mas-de-23-000-afectados",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Inundaciones en el norte y el Litoral: 2027 comenzó con 25 puertos en estado de evacuación y más de 23.000 afectados",
+   "link": "https://www.filo.news/noticia/2027/01/01/inundaciones-en-el-norte-y-el-litoral-2027-comenzo-con-25-puertos-en-estado-de-evacuacion-y-mas-de-23-000-afectados",
+   "excerpt": "Formosa continúa siendo la provincia con mayor cantidad de evacuados, mientras que el río Paraná permanece por encima de los niveles críticos en distintas localidades ribereñas.",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/20261225t215027z285788944rc22fpabraqzrtrmadp3argentinaweather2055_re.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T11:52-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "723862988d1ef429"
+  },
+  {
+   "id": "https://musebyclios.com/?p=135690",
+   "source": "Muse by Clio",
+   "category": "Publi",
+   "title": "Rula’s Weight-Room Bromance Gives You Something to Think About",
+   "link": "https://musebyclios.com/health/rulas-weight-room-bromance-gives-you-something-to-think-about/?utm_source=rss&utm_medium=rss&utm_campaign=rulas-weight-room-bromance-gives-you-something-to-think-about",
+   "excerpt": "Doing some heavy thinking? Want me to spot you? In fresh work launching today, mental healthcare brand Rula spoofs the workout/weight-loss memes so pervasive at this time of year. Does compassion, self-actualization and the inner strength to set personal boundaries come in…",
+   "image": "https://cdn.musebyclios.com/wp-content/uploads/2027/01/01095331/rula3.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T11:30-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": true,
+   "article": "6c758ad5f7da0146"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2027/01/01/ano-nuevo-en-la-ciudad-hubo-menos-autos-que-en-navidad-pero-mas-casos-de-alcoholemia-positiva",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Año Nuevo en la Ciudad: hubo menos autos que en Navidad, pero más casos de alcoholemia positiva",
+   "link": "https://www.filo.news/noticia/2027/01/01/ano-nuevo-en-la-ciudad-hubo-menos-autos-que-en-navidad-pero-mas-casos-de-alcoholemia-positiva",
+   "excerpt": "Hasta las 8 de la mañana se realizaron 4695 testeos en territorio porteño. El registro más elevado fue de 2,73 gramos de alcohol en sangre, más de cinco veces el máximo permitido.",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/2701014062114_re.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T11:05-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "915a9312646b1d07"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2027/01/01/javier-milei-proyecto-una-baja-de-la-inflacion-en-2027-y-aseguro-que-buscara-la-reeleccion-sin-plan-platita",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Javier Milei proyectó una baja de la inflación en 2027 y aseguró que buscará la reelección sin \"plan platita\"",
+   "link": "https://www.filo.news/noticia/2027/01/01/javier-milei-proyecto-una-baja-de-la-inflacion-en-2027-y-aseguro-que-buscara-la-reeleccion-sin-plan-platita",
+   "excerpt": "En una entrevista durante la madrugada de Año Nuevo, el Presidente anticipó una recuperación salarial, adelantó nuevas reformas y cuestionó a la oposición y al periodismo.",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/20261215t173320z72387871rc2h8paoiwojrtrmadp3g20summit3999_re.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T10:40-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "8b48fbff5976426e"
+  },
+  {
+   "id": "https://www.applesfera.com/seleccion/cinco-bases-carga-para-regalar-dia-reyes-a-amante-apple",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Cinco bases de carga para regalar el Día de Reyes a un amante de Apple",
+   "link": "https://www.applesfera.com/seleccion/cinco-bases-carga-para-regalar-dia-reyes-a-amante-apple",
+   "excerpt": "Quedan unos días para que llegue el Día de Reyes, por lo que va siendo hora de tenerlo todo atado y tener hasta el último regalo bien decidido. Si necesitas hacer un regalo a un usuario de Apple, las bases de carga son ideales, sobre todo si tiene dos o más dispositivos de la…",
+   "image": "https://i.blogs.es/5fe6c5/bases-de-carga/1024_2000.jpeg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T08:30-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "418f15924d73427a"
+  },
+  {
+   "id": "https://www.applesfera.com/aplicaciones-ios/al-iphone-le-faltaba-su-wrapped-ejercicio-esta-app-te-da-gratis-video-para-compartir",
+   "source": "Applesfera",
+   "category": "Mundo Apple",
+   "title": "Al iPhone le faltaba su 'Wrapped' de ejercicio. Esta app te lo da gratis y con un vídeo para compartir",
+   "link": "https://www.applesfera.com/aplicaciones-ios/al-iphone-le-faltaba-su-wrapped-ejercicio-esta-app-te-da-gratis-video-para-compartir",
+   "excerpt": "Spotify tiene su Wrapped y Apple Music tiene su Replay , pero ¿hay algo parecido con los pasos que damos o con el ejercicio que hacemos? Apple ha estrenado una nueva app Salud con iOS 27.3 y ahí tenemos todos nuestros datos, pero le falta un resumen del año de este estilo. Por…",
+   "image": "https://i.blogs.es/04e479/resuen-deporte-2026/1024_2000.jpeg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T07:00-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "ce1c206722a59096"
+  },
   {
    "id": "yt:video:LMwuGYBamsE",
    "source": "Greg Isenberg",
@@ -639,20 +765,6 @@ window.CIRCO = {
    "article": "5d85528695fd52d7"
   },
   {
-   "id": "https://www.filo.news/noticia/2026/12/30/ciberataque-al-ejercito-ordenan-una-auditoria-interna-y-descartan-denunciar-por-ahora",
-   "source": "Filo.News",
-   "category": "Notis",
-   "title": "Ciberataque al Ejército: ordenan una auditoría interna y descartan denunciar por ahora",
-   "link": "https://www.filo.news/noticia/2026/12/30/ciberataque-al-ejercito-ordenan-una-auditoria-interna-y-descartan-denunciar-por-ahora",
-   "excerpt": "La intrusión alcanzó siete casillas militares, incluidas las de Presti, Zarich y Tornero. Mientras se contiene la brecha, crecen los pedidos de una pericia independiente.",
-   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/filo1416441_re.png",
-   "day": "2026-12-30",
-   "ts": "2026-12-30T16:35-03:00",
-   "first_seen": "2026-12-30",
-   "og_checked": false,
-   "article": "8b67ea37d052091b"
-  },
-  {
    "id": "https://www.ciperchile.cl/?p=203518",
    "source": "CIPER",
    "category": "Notis",
@@ -665,6 +777,20 @@ window.CIRCO = {
    "first_seen": "2026-12-30",
    "og_checked": true,
    "article": "26be448014a1dc31"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/30/ciberataque-al-ejercito-ordenan-una-auditoria-interna-y-descartan-denunciar-por-ahora",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Ciberataque al Ejército: ordenan una auditoría interna y descartan denunciar por ahora",
+   "link": "https://www.filo.news/noticia/2026/12/30/ciberataque-al-ejercito-ordenan-una-auditoria-interna-y-descartan-denunciar-por-ahora",
+   "excerpt": "La intrusión alcanzó siete casillas militares, incluidas las de Presti, Zarich y Tornero. Mientras se contiene la brecha, crecen los pedidos de una pericia independiente.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/30/filo1416441_re.png",
+   "day": "2026-12-30",
+   "ts": "2026-12-30T16:35-03:00",
+   "first_seen": "2026-12-30",
+   "og_checked": false,
+   "article": "8b67ea37d052091b"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/30/copa-davis-2027-argentina-tiene-equipo-confirmado-para-recibir-a-a-eslovaquia",
@@ -3969,6 +4095,20 @@ window.CIRCO = {
    "first_seen": "2026-12-23",
    "og_checked": true,
    "article": "93b0fe4f521d4e9c"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062472",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "day": "2026-12-23",
+   "ts": "2026-12-23T19:19-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": true,
+   "article": "e494aba2ed05c324"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/23/casacion-dejo-firme-el-procesamiento-de-grabois-por-la-toma-del-instituto-peron",
@@ -38009,34 +38149,6 @@ window.CIRCO = {
    "first_seen": "2026-11-02",
    "og_checked": true,
    "article": "63bdb09b17d0f1fa"
-  },
-  {
-   "id": "https://musebyclios.com/?p=134194",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Nature’s Bounty Spotlights Women’s Health Issues to Close the Knowledge Gap",
-   "link": "https://musebyclios.com/health/natures-bounty-puts-a-spotlight-on-womens-health-issues-to-close-the-knowledge-gap/?utm_source=rss&utm_medium=rss&utm_campaign=natures-bounty-puts-a-spotlight-on-womens-health-issues-to-close-the-knowledge-gap",
-   "excerpt": "With “Supplement the Gap,” Nature’s Bounty focuses on real women’s experiences to address the gaps in health knowledge. The goal is to put women’s health research front and center while helping to elevate much-needed conversations. “The fact that less than 9 percent of U.S.…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/11/01174005/Supplement-the-Gap-Main.jpeg",
-   "day": "2026-11-01",
-   "ts": "2026-11-01T11:00-03:00",
-   "first_seen": "2026-11-02",
-   "og_checked": true,
-   "article": "9ec835fcb2a0b04c"
-  },
-  {
-   "id": "https://musebyclios.com/?p=134171",
-   "source": "Muse by Clio",
-   "category": "Publi",
-   "title": "Gus’ Spencer LaVallee Lives at the Intersection of Strategy and Creative",
-   "link": "https://musebyclios.com/2-minutes-with/gus-spencer-lavallee-lives-at-the-intersection-of-strategy-and-creative/?utm_source=rss&utm_medium=rss&utm_campaign=gus-spencer-lavallee-lives-at-the-intersection-of-strategy-and-creative",
-   "excerpt": "“Creative and strategy should never be separated,” Spencer LaVallee, co-founder & CCO of Gus. tells Muse. “The best work happens when they’re solving the same problem together, not when strategy hands down a brief and creative disappears for a few weeks before coming back with…",
-   "image": "https://cdn.musebyclios.com/wp-content/uploads/2026/10/31104306/Spencer-LaVallee.jpg",
-   "day": "2026-11-01",
-   "ts": "2026-11-01T09:00-03:00",
-   "first_seen": "2026-11-01",
-   "og_checked": true,
-   "article": "1141d735814d70aa"
   }
  ]
 };
