@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2027-01-01T14:56-03:00",
+ "updated": "2027-01-01T17:35-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,48 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.filo.news/noticia/2027/01/01/mercado-de-pases-2027-quienes-son-los-jugadores-que-quedaron-libres-en-el-futbol-argentino",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Mercado de pases 2027: quiénes son los jugadores que quedaron libres en el fútbol argentino",
+   "link": "https://www.filo.news/noticia/2027/01/01/mercado-de-pases-2027-quienes-son-los-jugadores-que-quedaron-libres-en-el-futbol-argentino",
+   "excerpt": "Franco Cristaldo, Rodrigo Rey y Cristian Tarragona se encuentran entre los nombres destacados que finalizaron sus contratos el 31 de diciembre. Algunos ya negocian con nuevos clubes.",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/7204117112_re.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T16:08-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "030f171d498fc5f0"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2027/01/01/ano-nuevo-2027-al-menos-26-heridos-durante-los-festejos-en-la-ciudad-de-buenos-aires",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Año Nuevo 2027: al menos 26 heridos durante los festejos en la Ciudad de Buenos Aires",
+   "link": "https://www.filo.news/noticia/2027/01/01/ano-nuevo-2027-al-menos-26-heridos-durante-los-festejos-en-la-ciudad-de-buenos-aires",
+   "excerpt": "Los hospitales públicos porteños atendieron a 20 personas con lesiones oculares y a seis con quemaduras. La cifra supera la registrada durante las celebraciones del año pasado.",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/15463648871901010108449_re.jpg",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T16:01-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": false,
+   "article": "7a8090db6e112eb7"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1063999",
+   "source": "The Verge · Google",
+   "category": "Tech + la IA",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T15:03-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": true,
+   "article": "560f3fe3e50af6e4"
+  },
   {
    "id": "https://www.filo.news/noticia/2027/01/01/aumentan-los-colectivos-el-subte-y-los-peajes-en-enero-de-2027-cuanto-costara-viajar-en-el-amba",
    "source": "Filo.News",
@@ -225,7 +267,7 @@ window.CIRCO = {
    "title": "Con Kicillof confirmado, la asunción de Lula reunirá al peronismo en Brasilia",
    "link": "https://www.filo.news/noticia/2026/12/31/con-kicillof-confirmado-la-asuncion-de-lula-reunira-al-peronismo-en-brasilia",
    "excerpt": "La Cancillería evitó confirmar si enviará una delegación oficial y el vínculo bilateral sigue sin embajadores desde agosto pasado.",
-   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t173832.9148797_re.png",
+   "image": "https://assets.dev-filo.dift.io/img/2027/01/01/2612288269706_re.jpg",
    "day": "2026-12-31",
    "ts": "2026-12-31T16:01-03:00",
    "first_seen": "2026-12-31",
@@ -9403,20 +9445,6 @@ window.CIRCO = {
    "article": "10342fb901e5aa6e"
   },
   {
-   "id": "https://www.theverge.com/?p=1057620",
-   "source": "The Verge · Google",
-   "category": "Tech + la IA",
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "day": "2026-12-16",
-   "ts": "2026-12-16T16:16-03:00",
-   "first_seen": "2026-12-16",
-   "og_checked": true,
-   "article": "f7a1b61d4e8be8e9"
-  },
-  {
    "id": "https://theinspiration.com/?p=63979",
    "source": "The Inspiration",
    "category": "Publi",
@@ -9429,6 +9457,20 @@ window.CIRCO = {
    "first_seen": "2026-12-16",
    "og_checked": false,
    "article": "1f92eb9dd6d70792"
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057620",
+   "source": "The Verge · Google",
+   "category": "Tech + la IA",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "day": "2026-12-16",
+   "ts": "2026-12-16T16:16-03:00",
+   "first_seen": "2026-12-16",
+   "og_checked": true,
+   "article": "f7a1b61d4e8be8e9"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/16/nuevo-aumento-en-las-tarifas-de-transporte-hasta-un-3-8-desde-enero-de-2027",
