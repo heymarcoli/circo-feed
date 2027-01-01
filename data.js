@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2026-12-31T17:16-03:00",
+ "updated": "2026-12-31T23:15-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -32,6 +32,11 @@ window.CIRCO = {
    "feed": "https://bencorde.com/feed.xml"
   },
   {
+   "name": "The Inspiration",
+   "category": "Publi",
+   "feed": "https://theinspiration.com/feed/"
+  },
+  {
    "name": "Muse by Clio",
    "category": "Publi",
    "feed": "https://musebyclios.com/feed/"
@@ -57,13 +62,50 @@ window.CIRCO = {
    "feed": "https://www.ciperchile.cl/feed/"
   }
  ],
- "errors": [
-  {
-   "url": "https://theinspiration.com/",
-   "error": "HTTP Error 429: Too Many Requests"
-  }
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "yt:video:LMwuGYBamsE",
+   "source": "Greg Isenberg",
+   "category": "Tech + la IA",
+   "title": "Sell local AI to businesses",
+   "link": "https://www.youtube.com/shorts/LMwuGYBamsE",
+   "excerpt": "Ras Mic comes back on the pod to talk through where we see opportunity in 2027. He sorts ideas by barrier to entry: the easier a business is to start, the better you have to be to win. From there we get into four bets, which are fine-tuning small models for companies, selling…",
+   "image": "https://i1.ytimg.com/vi/LMwuGYBamsE/hqdefault.jpg",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T18:30-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "f307c947f64129d3"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/con-foco-en-el-empleo-villarruel-cerro-el-ano-tomando-distancia-de-javier-milei",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Con foco en el empleo, Villarruel cerró el año tomando distancia de Javier Milei",
+   "link": "https://www.filo.news/noticia/2026/12/31/con-foco-en-el-empleo-villarruel-cerro-el-ano-tomando-distancia-de-javier-milei",
+   "excerpt": "La vicepresidenta reclamó defender lo nacional y pidió unidad para que el 2027 sea un camino más fácil para las familias argentinas.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t175119.7362659_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T16:42-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "9c34f4793e360615"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/con-kicillof-confirmado-la-asuncion-de-lula-reunira-al-peronismo-en-brasilia",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Con Kicillof confirmado, la asunción de Lula reunirá al peronismo en Brasilia",
+   "link": "https://www.filo.news/noticia/2026/12/31/con-kicillof-confirmado-la-asuncion-de-lula-reunira-al-peronismo-en-brasilia",
+   "excerpt": "La Cancillería evitó confirmar si enviará una delegación oficial y el vínculo bilateral sigue sin embajadores desde agosto pasado.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t173832.9148797_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T16:01-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "6a2929b5bfe44df5"
+  },
   {
    "id": "yt:video:RvuCK8t9o7Y",
    "source": "Greg Isenberg",
@@ -77,6 +119,20 @@ window.CIRCO = {
    "first_seen": "2026-12-31",
    "og_checked": false,
    "article": "9afeec26760a83e1"
+  },
+  {
+   "id": "https://www.filo.news/noticia/2026/12/31/ano-nuevo-en-olivos-milei-despedira-el-2026-en-familia-y-no-se-tomara-vacaciones",
+   "source": "Filo.News",
+   "category": "Notis",
+   "title": "Año Nuevo en Olivos: Milei despedirá el 2026 en familia y no se tomará vacaciones",
+   "link": "https://www.filo.news/noticia/2026/12/31/ano-nuevo-en-olivos-milei-despedira-el-2026-en-familia-y-no-se-tomara-vacaciones",
+   "excerpt": "El mandatario habilitó a los miembros de su Gabinete a descansar en enero antes de retomar el armado electoral rumbo a las próximas elecciones.",
+   "image": "https://assets.dev-filo.dift.io/img/2026/12/31/filo120261231t172440.2638433_re.png",
+   "day": "2026-12-31",
+   "ts": "2026-12-31T15:10-03:00",
+   "first_seen": "2026-12-31",
+   "og_checked": false,
+   "article": "70436a43f69ffc70"
   },
   {
    "id": "https://www.filo.news/noticia/2026/12/31/mauro-icardi-desmintio-los-rumores-sobre-la-posibilidad-de-jugar-en-la-argentina-jamas-me-ofreci-a-ningun-club",
