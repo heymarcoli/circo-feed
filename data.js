@@ -1,5 +1,5 @@
 window.CIRCO = {
- "updated": "2027-01-01T17:35-03:00",
+ "updated": "2027-01-01T23:17-03:00",
  "sources": [
   {
    "name": "The Verge · Apple",
@@ -64,6 +64,20 @@ window.CIRCO = {
  ],
  "errors": [],
  "items": [
+  {
+   "id": "https://www.theverge.com/?p=1064085",
+   "source": "The Verge · IA",
+   "category": "Tech + la IA",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+   "day": "2027-01-01",
+   "ts": "2027-01-01T18:55-03:00",
+   "first_seen": "2027-01-01",
+   "og_checked": true,
+   "article": "f4b1256d20751816"
+  },
   {
    "id": "https://www.filo.news/noticia/2027/01/01/mercado-de-pases-2027-quienes-son-los-jugadores-que-quedaron-libres-en-el-futbol-argentino",
    "source": "Filo.News",
